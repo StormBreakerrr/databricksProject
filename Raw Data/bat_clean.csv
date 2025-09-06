@@ -1,0 +1,916 @@
+match_no,match_between,team_innings,batsman_name,batting_position,dismissal,runs,balls,x4s,x6s,strike_rate,batsman_name_std,team_innings_std,boundary_runs,boundary_rate,non_boundary_runs,non_boundary_rate,order_bucket,match_no_chr
+1,England vs New Zealand,England,Jonny Bairstow,1,Out,33,35,4,1,94.300,Jonny Bairstow,England,22,0.6285714285714286,11,0.3142857142857143,Opener,1
+1,England vs New Zealand,England,Dawid Malan,2,Out,14,24,2,0,58.300,Dawid Malan,England,8,0.3333333333333333,6,0.25,Opener,1
+1,England vs New Zealand,England,Joe Root,3,Out,77,86,4,1,89.500,Joe Root,England,22,0.2558139534883721,55,0.6395348837209303,Middle,1
+1,England vs New Zealand,England,Harry Brook,4,Out,25,16,4,1,156.300,Harry Brook,England,22,1.375,3,0.1875,Middle,1
+1,England vs New Zealand,England,Moeen Ali,5,Out,11,17,1,0,64.700,Moeen Ali,England,4,0.23529411764705882,7,0.4117647058823529,Middle,1
+1,England vs New Zealand,England,Jos Buttler,6,Out,43,42,2,2,102.400,Jos Buttler,England,20,0.47619047619047616,23,0.5476190476190477,Finisher,1
+1,England vs New Zealand,England,Liam Livingstone,7,Out,20,22,3,0,90.900,Liam Livingstone,England,12,0.5454545454545454,8,0.36363636363636365,Finisher,1
+1,England vs New Zealand,England,Sam Curran,8,Out,14,19,0,0,73.700,Sam Curran,England,0,0,14,0.7368421052631579,Finisher,1
+1,England vs New Zealand,England,Chris Woakes,9,Out,11,12,1,0,91.700,Chris Woakes,England,4,0.3333333333333333,7,0.5833333333333334,Finisher,1
+1,England vs New Zealand,England,Adil Rashid,10,Not Out,15,13,0,1,115.400,Adil Rashid,England,6,0.46153846153846156,9,0.6923076923076923,Finisher,1
+1,England vs New Zealand,England,Mark Wood,11,Not Out,13,14,0,0,92.900,Mark Wood,England,0,0,13,0.9285714285714286,Finisher,1
+1,England vs New Zealand,New Zealand,Devon Conway,1,Not Out,152,121,19,3,125.600,Devon Conway,New Zealand,94,0.7768595041322314,58,0.4793388429752066,Opener,1
+1,England vs New Zealand,New Zealand,Will Young,2,Out,0,1,0,0,0.000,Will Young,New Zealand,0,0,0,0,Opener,1
+1,England vs New Zealand,New Zealand,Rachin Ravindra,3,Not Out,123,96,11,5,128.100,Rachin Ravindra,New Zealand,74,0.7708333333333334,49,0.5104166666666666,Middle,1
+2,Pakistan vs Netherlands,Pakistan,Fakhar Zaman,1,Out,12,15,3,0,80.000,Fakhar Zaman,Pakistan,12,0.8,0,0,Opener,2
+2,Pakistan vs Netherlands,Pakistan,Imam-ul-Haq,2,Out,15,19,2,0,78.900,Imam-Ul-Haq,Pakistan,8,0.42105263157894735,7,0.3684210526315789,Opener,2
+2,Pakistan vs Netherlands,Pakistan,Babar Azam,3,Out,5,18,0,0,27.800,Babar Azam,Pakistan,0,0,5,0.2777777777777778,Middle,2
+2,Pakistan vs Netherlands,Pakistan,Mohammad Rizwan,4,Out,68,75,8,0,90.700,Mohammad Rizwan,Pakistan,32,0.4266666666666667,36,0.48,Middle,2
+2,Pakistan vs Netherlands,Pakistan,Saud Shakeel,5,Out,68,52,9,1,130.800,Saud Shakeel,Pakistan,42,0.8076923076923077,26,0.5,Middle,2
+2,Pakistan vs Netherlands,Pakistan,Iftikhar Ahmed,6,Out,9,11,1,0,81.800,Iftikhar Ahmed,Pakistan,4,0.36363636363636365,5,0.45454545454545453,Finisher,2
+2,Pakistan vs Netherlands,Pakistan,Mohammad Nawaz,7,Out,39,43,4,0,90.700,Mohammad Nawaz,Pakistan,16,0.37209302325581395,23,0.5348837209302325,Finisher,2
+2,Pakistan vs Netherlands,Pakistan,Shadab Khan,8,Out,32,34,2,1,94.100,Shadab Khan,Pakistan,14,0.4117647058823529,18,0.5294117647058824,Finisher,2
+2,Pakistan vs Netherlands,Pakistan,Hasan Ali,9,Out,0,1,0,0,0.000,Hasan Ali,Pakistan,0,0,0,0,Finisher,2
+2,Pakistan vs Netherlands,Pakistan,Shaheen Afridi,10,Not Out,13,12,2,0,108.300,Shaheen Afridi,Pakistan,8,0.6666666666666666,5,0.4166666666666667,Finisher,2
+2,Pakistan vs Netherlands,Pakistan,Haris Rauf,11,Out,16,14,2,1,114.300,Haris Rauf,Pakistan,14,1,2,0.14285714285714285,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Vikramjit Singh,1,Out,52,67,4,1,77.600,Vikramjit Singh,Netherlands,22,0.3283582089552239,30,0.44776119402985076,Opener,2
+2,Pakistan vs Netherlands,Netherlands,Max O'Dowd,2,Out,5,12,1,0,41.700,Max O'dowd,Netherlands,4,0.3333333333333333,1,0.08333333333333333,Opener,2
+2,Pakistan vs Netherlands,Netherlands,Colin Ackermann,3,Out,17,21,3,0,81.000,Colin Ackermann,Netherlands,12,0.5714285714285714,5,0.23809523809523808,Middle,2
+2,Pakistan vs Netherlands,Netherlands,Bas de Leede,4,Out,67,68,6,2,98.500,Bas De Leede,Netherlands,36,0.5294117647058824,31,0.45588235294117646,Middle,2
+2,Pakistan vs Netherlands,Netherlands,Teja Nidamanuru,5,Out,5,9,1,0,55.600,Teja Nidamanuru,Netherlands,4,0.4444444444444444,1,0.1111111111111111,Middle,2
+2,Pakistan vs Netherlands,Netherlands,Scott Edwards,6,Out,0,2,0,0,0.000,Scott Edwards,Netherlands,0,0,0,0,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Saqib Zulfiqar,7,Out,10,18,1,0,55.600,Saqib Zulfiqar,Netherlands,4,0.2222222222222222,6,0.3333333333333333,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Roelof van der Merwe,8,Out,4,7,0,0,57.100,Roelof Van Der Merwe,Netherlands,0,0,4,0.5714285714285714,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Logan van Beek,9,Not Out,28,28,3,1,100.000,Logan Van Beek,Netherlands,18,0.6428571428571429,10,0.35714285714285715,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Aryan Dutt,10,Out,1,2,0,0,50.000,Aryan Dutt,Netherlands,0,0,1,0.5,Finisher,2
+2,Pakistan vs Netherlands,Netherlands,Paul van Meekeren,11,Out,7,12,1,0,58.300,Paul Van Meekeren,Netherlands,4,0.3333333333333333,3,0.25,Finisher,2
+3,Afghanistan vs Bangladesh,Afghanistan,Rahmanullah Gurbaz,1,Out,47,62,4,1,75.800,Rahmanullah Gurbaz,Afghanistan,22,0.3548387096774194,25,0.4032258064516129,Opener,3
+3,Afghanistan vs Bangladesh,Afghanistan,Ibrahim Zadran,2,Out,22,25,3,1,88.000,Ibrahim Zadran,Afghanistan,18,0.72,4,0.16,Opener,3
+3,Afghanistan vs Bangladesh,Afghanistan,Rahmat Shah,3,Out,18,25,1,0,72.000,Rahmat Shah,Afghanistan,4,0.16,14,0.56,Middle,3
+3,Afghanistan vs Bangladesh,Afghanistan,Hashmatullah Shahidi,4,Out,18,38,2,0,47.400,Hashmatullah Shahidi,Afghanistan,8,0.21052631578947367,10,0.2631578947368421,Middle,3
+3,Afghanistan vs Bangladesh,Afghanistan,Najibullah Zadran,5,Out,5,13,0,0,38.500,Najibullah Zadran,Afghanistan,0,0,5,0.38461538461538464,Middle,3
+3,Afghanistan vs Bangladesh,Afghanistan,Mohammad Nabi,6,Out,6,12,0,0,50.000,Mohammad Nabi,Afghanistan,0,0,6,0.5,Finisher,3
+3,Afghanistan vs Bangladesh,Afghanistan,Azmatullah Omarzai,7,Out,22,20,4,0,110.000,Azmatullah Omarzai,Afghanistan,16,0.8,6,0.3,Finisher,3
+3,Afghanistan vs Bangladesh,Afghanistan,Rashid Khan,8,Out,9,16,1,0,56.300,Rashid Khan,Afghanistan,4,0.25,5,0.3125,Finisher,3
+3,Afghanistan vs Bangladesh,Afghanistan,Mujeeb Ur Rahman,9,Out,1,4,0,0,25.000,Mujeeb Ur Rahman,Afghanistan,0,0,1,0.25,Finisher,3
+3,Afghanistan vs Bangladesh,Afghanistan,Naveen-ul-Haq,10,Out,0,6,0,0,0.000,Naveen-Ul-Haq,Afghanistan,0,0,0,0,Finisher,3
+3,Afghanistan vs Bangladesh,Afghanistan,Fazalhaq Farooqi,11,Not Out,0,3,0,0,0.000,Fazalhaq Farooqi,Afghanistan,0,0,0,0,Finisher,3
+3,Afghanistan vs Bangladesh,Bangladesh,Tanzid Hasan,1,Out,5,13,1,0,38.500,Tanzid Hasan,Bangladesh,4,0.3076923076923077,1,0.07692307692307693,Opener,3
+3,Afghanistan vs Bangladesh,Bangladesh,Litton Das,2,Out,13,18,2,0,72.200,Litton Das,Bangladesh,8,0.4444444444444444,5,0.2777777777777778,Opener,3
+3,Afghanistan vs Bangladesh,Bangladesh,Mehidy Hasan Miraz,3,Out,57,73,5,0,78.100,Mehidy Hasan Miraz,Bangladesh,20,0.273972602739726,37,0.5068493150684932,Middle,3
+3,Afghanistan vs Bangladesh,Bangladesh,Najmul Hossain Shanto,4,Not Out,59,83,3,1,71.100,Najmul Hossain Shanto,Bangladesh,18,0.21686746987951808,41,0.4939759036144578,Middle,3
+3,Afghanistan vs Bangladesh,Bangladesh,Shakib Al Hasan,5,Out,14,19,2,0,73.700,Shakib Al Hasan,Bangladesh,8,0.42105263157894735,6,0.3157894736842105,Middle,3
+3,Afghanistan vs Bangladesh,Bangladesh,Mustafizur Rahman,6,Not Out,2,3,0,0,66.700,Mustafizur Rahman,Bangladesh,0,0,2,0.6666666666666666,Finisher,3
+4,South Africa vs Sri Lanka,South Africa,Quinton de Kock,1,Out,100,84,12,3,119.000,Quinton De Kock,South Africa,66,0.7857142857142857,34,0.40476190476190477,Opener,4
+4,South Africa vs Sri Lanka,South Africa,Temba Bavuma,2,Out,8,5,2,0,160.000,Temba Bavuma,South Africa,8,1.6,0,0,Opener,4
+4,South Africa vs Sri Lanka,South Africa,Rassie van der Dussen,3,Out,108,110,13,2,98.200,Rassie Van Der Dussen,South Africa,64,0.5818181818181818,44,0.4,Middle,4
+4,South Africa vs Sri Lanka,South Africa,Aiden Markram,4,Out,106,54,14,3,196.300,Aiden Markram,South Africa,74,1.3703703703703705,32,0.5925925925925926,Middle,4
+4,South Africa vs Sri Lanka,South Africa,Heinrich Klaasen,5,Out,32,20,1,3,160.000,Heinrich Klaasen,South Africa,22,1.1,10,0.5,Middle,4
+4,South Africa vs Sri Lanka,South Africa,David Miller,6,Not Out,39,21,3,2,185.700,David Miller,South Africa,24,1.1428571428571428,15,0.7142857142857143,Finisher,4
+4,South Africa vs Sri Lanka,South Africa,Marco Jansen,7,Not Out,12,7,0,1,171.400,Marco Jansen,South Africa,6,0.8571428571428571,6,0.8571428571428571,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Pathum Nissanka,1,Out,0,3,0,0,0.000,Pathum Nissanka,Sri Lanka,0,0,0,0,Opener,4
+4,South Africa vs Sri Lanka,Sri Lanka,Kusal Janith Perera,2,Out,7,15,1,0,46.700,Kusal Janith Perera,Sri Lanka,4,0.26666666666666666,3,0.2,Opener,4
+4,South Africa vs Sri Lanka,Sri Lanka,Kusal Mendis,3,Out,76,42,4,8,181.000,Kusal Mendis,Sri Lanka,64,1.5238095238095237,12,0.2857142857142857,Middle,4
+4,South Africa vs Sri Lanka,Sri Lanka,Sadeera Samarawickrama,4,Out,23,19,3,1,121.100,Sadeera Samarawickrama,Sri Lanka,18,0.9473684210526315,5,0.2631578947368421,Middle,4
+4,South Africa vs Sri Lanka,Sri Lanka,Charith Asalanka,5,Out,79,65,8,4,121.500,Charith Asalanka,Sri Lanka,56,0.8615384615384616,23,0.35384615384615387,Middle,4
+4,South Africa vs Sri Lanka,Sri Lanka,Dhananjaya de Silva,6,Out,11,14,1,0,78.600,Dhananjaya De Silva,Sri Lanka,4,0.2857142857142857,7,0.5,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Dasun Shanaka,7,Out,68,62,6,3,109.700,Dasun Shanaka,Sri Lanka,42,0.6774193548387096,26,0.41935483870967744,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Dunith Wellalage,8,Out,0,1,0,0,0.000,Dunith Wellalage,Sri Lanka,0,0,0,0,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Kasun Rajitha,9,Out,33,31,4,1,106.500,Kasun Rajitha,Sri Lanka,22,0.7096774193548387,11,0.3548387096774194,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Matheesha Pathirana,10,Out,5,16,1,0,31.300,Matheesha Pathirana,Sri Lanka,4,0.25,1,0.0625,Finisher,4
+4,South Africa vs Sri Lanka,Sri Lanka,Dilshan Madushanka,11,Not Out,4,2,1,0,200.000,Dilshan Madushanka,Sri Lanka,4,2,0,0,Finisher,4
+5,Australia vs India,Australia,David Warner,1,Out,41,52,6,0,78.800,David Warner,Australia,24,0.46153846153846156,17,0.3269230769230769,Opener,5
+5,Australia vs India,Australia,Mitchell Marsh,2,Out,0,6,0,0,0.000,Mitchell Marsh,Australia,0,0,0,0,Opener,5
+5,Australia vs India,Australia,Steve Smith,3,Out,46,71,5,0,64.800,Steve Smith,Australia,20,0.28169014084507044,26,0.36619718309859156,Middle,5
+5,Australia vs India,Australia,Marnus Labuschagne,4,Out,27,41,1,0,65.900,Marnus Labuschagne,Australia,4,0.0975609756097561,23,0.5609756097560976,Middle,5
+5,Australia vs India,Australia,Glenn Maxwell,5,Out,15,25,1,0,60.000,Glenn Maxwell,Australia,4,0.16,11,0.44,Middle,5
+5,Australia vs India,Australia,Alex Carey,6,Out,0,2,0,0,0.000,Alex Carey,Australia,0,0,0,0,Finisher,5
+5,Australia vs India,Australia,Cameron Green,7,Out,8,20,0,0,40.000,Cameron Green,Australia,0,0,8,0.4,Finisher,5
+5,Australia vs India,Australia,Pat Cummins,8,Out,15,24,1,1,62.500,Pat Cummins,Australia,10,0.4166666666666667,5,0.20833333333333334,Finisher,5
+5,Australia vs India,Australia,Mitchell Starc,9,Out,28,35,2,1,80.000,Mitchell Starc,Australia,14,0.4,14,0.4,Finisher,5
+5,Australia vs India,Australia,Adam Zampa,10,Out,6,20,0,0,30.000,Adam Zampa,Australia,0,0,6,0.3,Finisher,5
+5,Australia vs India,Australia,Josh Hazlewood,11,Not Out,1,1,0,0,100.000,Josh Hazlewood,Australia,0,0,1,1,Finisher,5
+5,Australia vs India,India,Rohit Sharma,1,Out,0,6,0,0,0.000,Rohit Sharma,India,0,0,0,0,Opener,5
+5,Australia vs India,India,Ishan Kishan,2,Out,0,1,0,0,0.000,Ishan Kishan,India,0,0,0,0,Opener,5
+5,Australia vs India,India,Virat Kohli,3,Out,85,116,6,0,73.300,Virat Kohli,India,24,0.20689655172413793,61,0.5258620689655172,Middle,5
+5,Australia vs India,India,Shreyas Iyer,4,Out,0,3,0,0,0.000,Shreyas Iyer,India,0,0,0,0,Middle,5
+5,Australia vs India,India,KL Rahul,5,Not Out,97,115,8,2,84.300,Kl Rahul,India,44,0.3826086956521739,53,0.4608695652173913,Middle,5
+5,Australia vs India,India,Hardik Pandya,6,Not Out,11,8,0,1,137.500,Hardik Pandya,India,6,0.75,5,0.625,Finisher,5
+6,New Zealand vs Netherlands,New Zealand,Devon Conway,1,Out,32,40,5,1,80.000,Devon Conway,New Zealand,26,0.65,6,0.15,Opener,6
+6,New Zealand vs Netherlands,New Zealand,Will Young,2,Out,70,80,7,2,87.500,Will Young,New Zealand,40,0.5,30,0.375,Opener,6
+6,New Zealand vs Netherlands,New Zealand,Rachin Ravindra,3,Out,51,51,3,1,100.000,Rachin Ravindra,New Zealand,18,0.35294117647058826,33,0.6470588235294118,Middle,6
+6,New Zealand vs Netherlands,New Zealand,Daryl Mitchell,4,Out,48,47,5,2,102.100,Daryl Mitchell,New Zealand,32,0.6808510638297872,16,0.3404255319148936,Middle,6
+6,New Zealand vs Netherlands,New Zealand,Tom Latham,5,Out,53,46,6,1,115.200,Tom Latham,New Zealand,30,0.6521739130434783,23,0.5,Middle,6
+6,New Zealand vs Netherlands,New Zealand,Glenn Phillips,6,Out,4,4,1,0,100.000,Glenn Phillips,New Zealand,4,1,0,0,Finisher,6
+6,New Zealand vs Netherlands,New Zealand,Mark Chapman,7,Out,5,13,0,0,38.500,Mark Chapman,New Zealand,0,0,5,0.38461538461538464,Finisher,6
+6,New Zealand vs Netherlands,New Zealand,Mitchell Santner,8,Not Out,36,17,3,2,211.800,Mitchell Santner,New Zealand,24,1.411764705882353,12,0.7058823529411765,Finisher,6
+6,New Zealand vs Netherlands,New Zealand,Matt Henry,9,Not Out,10,4,0,1,250.000,Matt Henry,New Zealand,6,1.5,4,1,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Vikramjit Singh,1,Out,12,20,1,0,60.000,Vikramjit Singh,Netherlands,4,0.2,8,0.4,Opener,6
+6,New Zealand vs Netherlands,Netherlands,Max O'Dowd,2,Out,16,31,2,0,51.600,Max O'dowd,Netherlands,8,0.25806451612903225,8,0.25806451612903225,Opener,6
+6,New Zealand vs Netherlands,Netherlands,Colin Ackermann,3,Out,69,73,5,0,94.500,Colin Ackermann,Netherlands,20,0.273972602739726,49,0.6712328767123288,Middle,6
+6,New Zealand vs Netherlands,Netherlands,Bas de Leede,4,Out,18,25,3,0,72.000,Bas De Leede,Netherlands,12,0.48,6,0.24,Middle,6
+6,New Zealand vs Netherlands,Netherlands,Teja Nidamanuru,5,Out,21,26,2,1,80.800,Teja Nidamanuru,Netherlands,14,0.5384615384615384,7,0.2692307692307692,Middle,6
+6,New Zealand vs Netherlands,Netherlands,Scott Edwards,6,Out,30,27,2,1,111.100,Scott Edwards,Netherlands,14,0.5185185185185185,16,0.5925925925925926,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Sybrand Engelbrecht,7,Out,29,34,3,0,85.300,Sybrand Engelbrecht,Netherlands,12,0.35294117647058826,17,0.5,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Roelof van der Merwe,8,Out,1,6,0,0,16.700,Roelof Van Der Merwe,Netherlands,0,0,1,0.16666666666666666,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Ryan Klein,9,Out,8,15,0,0,53.300,Ryan Klein,Netherlands,0,0,8,0.5333333333333333,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Aryan Dutt,10,Out,11,20,0,1,55.000,Aryan Dutt,Netherlands,6,0.3,5,0.25,Finisher,6
+6,New Zealand vs Netherlands,Netherlands,Paul van Meekeren,11,Not Out,4,3,1,0,133.300,Paul Van Meekeren,Netherlands,4,1.3333333333333333,0,0,Finisher,6
+7,England vs Bangladesh,England,Jonny Bairstow,1,Out,52,59,8,0,88.136,Jonny Bairstow,England,32,0.5423728813559322,20,0.3389830508474576,Opener,7
+7,England vs Bangladesh,England,Dawid Malan,2,Out,140,107,16,5,130.841,Dawid Malan,England,94,0.8785046728971962,46,0.42990654205607476,Opener,7
+7,England vs Bangladesh,England,Joe Root,3,Out,82,68,8,1,120.588,Joe Root,England,38,0.5588235294117647,44,0.6470588235294118,Middle,7
+7,England vs Bangladesh,England,Jos Buttler,4,Out,20,10,1,1,200.000,Jos Buttler,England,10,1,10,1,Middle,7
+7,England vs Bangladesh,England,Harry Brook,5,Out,20,15,3,0,133.333,Harry Brook,England,12,0.8,8,0.5333333333333333,Middle,7
+7,England vs Bangladesh,England,Liam Livingstone,6,Out,0,1,0,0,0.000,Liam Livingstone,England,0,0,0,0,Finisher,7
+7,England vs Bangladesh,England,Sam Curran,7,Out,11,15,1,0,73.333,Sam Curran,England,4,0.26666666666666666,7,0.4666666666666667,Finisher,7
+7,England vs Bangladesh,England,Chris Woakes,8,Out,14,11,2,0,127.273,Chris Woakes,England,8,0.7272727272727273,6,0.5454545454545454,Finisher,7
+7,England vs Bangladesh,England,Adil Rashid,9,Out,11,7,1,0,157.143,Adil Rashid,England,4,0.5714285714285714,7,1,Finisher,7
+7,England vs Bangladesh,England,Mark Wood,10,Not Out,6,5,1,0,120.000,Mark Wood,England,4,0.8,2,0.4,Finisher,7
+7,England vs Bangladesh,England,Reece Topley,11,Not Out,1,2,0,0,50.000,Reece Topley,England,0,0,1,0.5,Finisher,7
+7,England vs Bangladesh,Bangladesh,Litton Das,1,Out,76,66,7,2,115.152,Litton Das,Bangladesh,40,0.6060606060606061,36,0.5454545454545454,Opener,7
+7,England vs Bangladesh,Bangladesh,Tanzim Hasan,2,Out,1,2,0,0,50.000,Tanzim Hasan,Bangladesh,0,0,1,0.5,Opener,7
+7,England vs Bangladesh,Bangladesh,Najmul Hossain Shanto,3,Out,0,1,0,0,0.000,Najmul Hossain Shanto,Bangladesh,0,0,0,0,Middle,7
+7,England vs Bangladesh,Bangladesh,Shakib Al Hasan,4,Out,1,9,0,0,11.111,Shakib Al Hasan,Bangladesh,0,0,1,0.1111111111111111,Middle,7
+7,England vs Bangladesh,Bangladesh,Mehidy Hasan Miraz,5,Out,8,7,1,0,114.286,Mehidy Hasan Miraz,Bangladesh,4,0.5714285714285714,4,0.5714285714285714,Middle,7
+7,England vs Bangladesh,Bangladesh,Mushfiqur Rahim,6,Out,51,64,4,0,79.688,Mushfiqur Rahim,Bangladesh,16,0.25,35,0.546875,Finisher,7
+7,England vs Bangladesh,Bangladesh,Towhid Hridoy,7,Out,39,61,2,0,63.934,Towhid Hridoy,Bangladesh,8,0.13114754098360656,31,0.5081967213114754,Finisher,7
+7,England vs Bangladesh,Bangladesh,Mahedi Hasan,8,Out,14,32,1,0,43.750,Mahedi Hasan,Bangladesh,4,0.125,10,0.3125,Finisher,7
+7,England vs Bangladesh,Bangladesh,Taskin Ahmed,9,Out,15,25,0,1,60.000,Taskin Ahmed,Bangladesh,6,0.24,9,0.36,Finisher,7
+7,England vs Bangladesh,Bangladesh,Shoriful Islam,10,Out,12,14,2,0,85.714,Shoriful Islam,Bangladesh,8,0.5714285714285714,4,0.2857142857142857,Finisher,7
+7,England vs Bangladesh,Bangladesh,Mustafizur Rahman,11,Not Out,3,9,0,0,33.333,Mustafizur Rahman,Bangladesh,0,0,3,0.3333333333333333,Finisher,7
+8,Sri Lanka vs Pakistan,Sri Lanka,Pathum Nissanka,1,Out,51,61,7,1,83.607,Pathum Nissanka,Sri Lanka,34,0.5573770491803278,17,0.2786885245901639,Opener,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Kusal Janith Perera,2,Out,0,4,0,0,0.000,Kusal Janith Perera,Sri Lanka,0,0,0,0,Opener,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Kusal Mendis,3,Out,122,77,14,6,158.442,Kusal Mendis,Sri Lanka,92,1.1948051948051948,30,0.38961038961038963,Middle,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Sadeera Samarawickrama,4,Out,108,89,11,2,121.348,Sadeera Samarawickrama,Sri Lanka,56,0.6292134831460674,52,0.5842696629213483,Middle,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Charith Asalanka,5,Out,1,3,0,0,33.333,Charith Asalanka,Sri Lanka,0,0,1,0.3333333333333333,Middle,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Dhananjaya de Silva,6,Out,25,34,3,0,73.529,Dhananjaya De Silva,Sri Lanka,12,0.35294117647058826,13,0.38235294117647056,Finisher,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Dasun Shanaka,7,Out,12,18,0,0,66.667,Dasun Shanaka,Sri Lanka,0,0,12,0.6666666666666666,Finisher,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Dunith Wellalage,8,Out,10,8,1,0,125.000,Dunith Wellalage,Sri Lanka,4,0.5,6,0.75,Finisher,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Maheesh Theekshana,9,Out,0,4,0,0,0.000,Maheesh Theekshana,Sri Lanka,0,0,0,0,Finisher,8
+8,Sri Lanka vs Pakistan,Sri Lanka,Matheesha Pathirana,10,Out,1,3,0,0,33.333,Matheesha Pathirana,Sri Lanka,0,0,1,0.3333333333333333,Finisher,8
+8,Sri Lanka vs Pakistan,Pakistan,Abdullah Shafique,1,Out,113,103,10,3,109.709,Abdullah Shafique,Pakistan,58,0.5631067961165048,55,0.5339805825242718,Opener,8
+8,Sri Lanka vs Pakistan,Pakistan,Imam-ul-Haq,2,Out,12,12,1,0,100.000,Imam-Ul-Haq,Pakistan,4,0.3333333333333333,8,0.6666666666666666,Opener,8
+8,Sri Lanka vs Pakistan,Pakistan,Babar Azam,3,Out,10,15,1,0,66.667,Babar Azam,Pakistan,4,0.26666666666666666,6,0.4,Middle,8
+8,Sri Lanka vs Pakistan,Pakistan,Mohammad Rizwan,4,Not Out,131,121,8,3,108.264,Mohammad Rizwan,Pakistan,50,0.4132231404958678,81,0.6694214876033058,Middle,8
+8,Sri Lanka vs Pakistan,Pakistan,Saud Shakeel,5,Out,31,30,2,0,103.333,Saud Shakeel,Pakistan,8,0.26666666666666666,23,0.7666666666666667,Middle,8
+8,Sri Lanka vs Pakistan,Pakistan,Iftikhar Ahmed,6,Not Out,22,10,4,0,220.000,Iftikhar Ahmed,Pakistan,16,1.6,6,0.6,Finisher,8
+9,Afghanistan vs India,Afghanistan,Rahmanullah Gurbaz,1,Out,21,28,3,1,75.000,Rahmanullah Gurbaz,Afghanistan,18,0.6428571428571429,3,0.10714285714285714,Opener,9
+9,Afghanistan vs India,Afghanistan,Ibrahim Zadran,2,Out,22,28,4,0,78.600,Ibrahim Zadran,Afghanistan,16,0.5714285714285714,6,0.21428571428571427,Opener,9
+9,Afghanistan vs India,Afghanistan,Rahmat Shah,3,Out,16,22,3,0,72.700,Rahmat Shah,Afghanistan,12,0.5454545454545454,4,0.18181818181818182,Middle,9
+9,Afghanistan vs India,Afghanistan,Hashmatullah Shahidi,4,Out,80,88,8,1,90.900,Hashmatullah Shahidi,Afghanistan,38,0.4318181818181818,42,0.4772727272727273,Middle,9
+9,Afghanistan vs India,Afghanistan,Azmatullah Omarzai,5,Out,62,69,2,4,89.900,Azmatullah Omarzai,Afghanistan,32,0.463768115942029,30,0.43478260869565216,Middle,9
+9,Afghanistan vs India,Afghanistan,Mohammad Nabi,6,Out,19,27,1,0,70.400,Mohammad Nabi,Afghanistan,4,0.14814814814814814,15,0.5555555555555556,Finisher,9
+9,Afghanistan vs India,Afghanistan,Najibullah Zadran,7,Out,2,8,0,0,25.000,Najibullah Zadran,Afghanistan,0,0,2,0.25,Finisher,9
+9,Afghanistan vs India,Afghanistan,Rashid Khan,8,Out,16,12,1,1,133.300,Rashid Khan,Afghanistan,10,0.8333333333333334,6,0.5,Finisher,9
+9,Afghanistan vs India,Afghanistan,Mujeeb Ur Rahman,9,Not Out,10,12,2,0,83.300,Mujeeb Ur Rahman,Afghanistan,8,0.6666666666666666,2,0.16666666666666666,Finisher,9
+9,Afghanistan vs India,Afghanistan,Naveen-ul-Haq,10,Not Out,9,8,1,0,112.500,Naveen-Ul-Haq,Afghanistan,4,0.5,5,0.625,Finisher,9
+9,Afghanistan vs India,India,Rohit Sharma,1,Out,131,84,16,5,156.000,Rohit Sharma,India,94,1.119047619047619,37,0.44047619047619047,Opener,9
+9,Afghanistan vs India,India,Ishan Kishan,2,Out,47,47,5,2,100.000,Ishan Kishan,India,32,0.6808510638297872,15,0.3191489361702128,Opener,9
+9,Afghanistan vs India,India,Virat Kohli,3,Not Out,55,56,6,0,98.200,Virat Kohli,India,24,0.42857142857142855,31,0.5535714285714286,Middle,9
+9,Afghanistan vs India,India,Shreyas Iyer,4,Not Out,25,23,1,1,108.700,Shreyas Iyer,India,10,0.43478260869565216,15,0.6521739130434783,Middle,9
+10,South Africa vs Australia,South Africa,Quinton de Kock,1,Out,109,106,8,5,102.830,Quinton De Kock,South Africa,62,0.5849056603773585,47,0.44339622641509435,Opener,10
+47,South Africa vs Australia,South Africa,Quinton de Kock,1,Out,109,106,8,5,102.830,Quinton De Kock,South Africa,62,0.5849056603773585,47,0.44339622641509435,Opener,47
+10,South Africa vs Australia,South Africa,Temba Bavuma,2,Out,35,55,2,0,63.636,Temba Bavuma,South Africa,8,0.14545454545454545,27,0.4909090909090909,Opener,10
+47,South Africa vs Australia,South Africa,Temba Bavuma,2,Out,35,55,2,0,63.636,Temba Bavuma,South Africa,8,0.14545454545454545,27,0.4909090909090909,Opener,47
+10,South Africa vs Australia,South Africa,Rassie van der Dussen,3,Out,26,30,2,0,86.667,Rassie Van Der Dussen,South Africa,8,0.26666666666666666,18,0.6,Middle,10
+47,South Africa vs Australia,South Africa,Rassie van der Dussen,3,Out,26,30,2,0,86.667,Rassie Van Der Dussen,South Africa,8,0.26666666666666666,18,0.6,Middle,47
+10,South Africa vs Australia,South Africa,Aiden Markram,4,Out,56,44,7,1,127.273,Aiden Markram,South Africa,34,0.7727272727272727,22,0.5,Middle,10
+47,South Africa vs Australia,South Africa,Aiden Markram,4,Out,56,44,7,1,127.273,Aiden Markram,South Africa,34,0.7727272727272727,22,0.5,Middle,47
+10,South Africa vs Australia,South Africa,Heinrich Klaasen,5,Out,29,27,3,0,107.407,Heinrich Klaasen,South Africa,12,0.4444444444444444,17,0.6296296296296297,Middle,10
+47,South Africa vs Australia,South Africa,Heinrich Klaasen,5,Out,29,27,3,0,107.407,Heinrich Klaasen,South Africa,12,0.4444444444444444,17,0.6296296296296297,Middle,47
+10,South Africa vs Australia,South Africa,David Miller,6,Out,17,13,1,1,130.769,David Miller,South Africa,10,0.7692307692307693,7,0.5384615384615384,Finisher,10
+47,South Africa vs Australia,South Africa,David Miller,6,Out,17,13,1,1,130.769,David Miller,South Africa,10,0.7692307692307693,7,0.5384615384615384,Finisher,47
+10,South Africa vs Australia,South Africa,Marco Jansen,7,Out,26,22,3,1,118.182,Marco Jansen,South Africa,18,0.8181818181818182,8,0.36363636363636365,Finisher,10
+47,South Africa vs Australia,South Africa,Marco Jansen,7,Out,26,22,3,1,118.182,Marco Jansen,South Africa,18,0.8181818181818182,8,0.36363636363636365,Finisher,47
+10,South Africa vs Australia,South Africa,Kagiso Rabada,8,Not Out,0,1,0,0,0.000,Kagiso Rabada,South Africa,0,0,0,0,Finisher,10
+47,South Africa vs Australia,South Africa,Kagiso Rabada,8,Not Out,0,1,0,0,0.000,Kagiso Rabada,South Africa,0,0,0,0,Finisher,47
+10,South Africa vs Australia,South Africa,Keshav Maharaj,9,Not Out,0,2,0,0,0.000,Keshav Maharaj,South Africa,0,0,0,0,Finisher,10
+47,South Africa vs Australia,South Africa,Keshav Maharaj,9,Not Out,0,2,0,0,0.000,Keshav Maharaj,South Africa,0,0,0,0,Finisher,47
+10,South Africa vs Australia,Australia,Mitchell Marsh,1,Out,7,15,0,0,46.667,Mitchell Marsh,Australia,0,0,7,0.4666666666666667,Opener,10
+47,South Africa vs Australia,Australia,Mitchell Marsh,1,Out,7,15,0,0,46.667,Mitchell Marsh,Australia,0,0,7,0.4666666666666667,Opener,47
+10,South Africa vs Australia,Australia,David Warner,2,Out,13,27,2,0,48.148,David Warner,Australia,8,0.2962962962962963,5,0.18518518518518517,Opener,10
+47,South Africa vs Australia,Australia,David Warner,2,Out,13,27,2,0,48.148,David Warner,Australia,8,0.2962962962962963,5,0.18518518518518517,Opener,47
+10,South Africa vs Australia,Australia,Steve Smith,3,Out,19,16,4,0,118.750,Steve Smith,Australia,16,1,3,0.1875,Middle,10
+47,South Africa vs Australia,Australia,Steve Smith,3,Out,19,16,4,0,118.750,Steve Smith,Australia,16,1,3,0.1875,Middle,47
+10,South Africa vs Australia,Australia,Marnus Labuschagne,4,Out,46,74,3,0,62.162,Marnus Labuschagne,Australia,12,0.16216216216216217,34,0.4594594594594595,Middle,10
+47,South Africa vs Australia,Australia,Marnus Labuschagne,4,Out,46,74,3,0,62.162,Marnus Labuschagne,Australia,12,0.16216216216216217,34,0.4594594594594595,Middle,47
+10,South Africa vs Australia,Australia,Josh Inglis,5,Out,5,4,1,0,125.000,Josh Inglis,Australia,4,1,1,0.25,Middle,10
+47,South Africa vs Australia,Australia,Josh Inglis,5,Out,5,4,1,0,125.000,Josh Inglis,Australia,4,1,1,0.25,Middle,47
+10,South Africa vs Australia,Australia,Glenn Maxwell,6,Out,3,17,0,0,17.647,Glenn Maxwell,Australia,0,0,3,0.17647058823529413,Finisher,10
+47,South Africa vs Australia,Australia,Glenn Maxwell,6,Out,3,17,0,0,17.647,Glenn Maxwell,Australia,0,0,3,0.17647058823529413,Finisher,47
+10,South Africa vs Australia,Australia,Marcus Stoinis,7,Out,5,4,1,0,125.000,Marcus Stoinis,Australia,4,1,1,0.25,Finisher,10
+47,South Africa vs Australia,Australia,Marcus Stoinis,7,Out,5,4,1,0,125.000,Marcus Stoinis,Australia,4,1,1,0.25,Finisher,47
+10,South Africa vs Australia,Australia,Mitchell Starc,8,Out,27,51,3,0,52.941,Mitchell Starc,Australia,12,0.23529411764705882,15,0.29411764705882354,Finisher,10
+47,South Africa vs Australia,Australia,Mitchell Starc,8,Out,27,51,3,0,52.941,Mitchell Starc,Australia,12,0.23529411764705882,15,0.29411764705882354,Finisher,47
+10,South Africa vs Australia,Australia,Pat Cummins,9,Out,22,21,4,0,104.762,Pat Cummins,Australia,16,0.7619047619047619,6,0.2857142857142857,Finisher,10
+47,South Africa vs Australia,Australia,Pat Cummins,9,Out,22,21,4,0,104.762,Pat Cummins,Australia,16,0.7619047619047619,6,0.2857142857142857,Finisher,47
+10,South Africa vs Australia,Australia,Adam Zampa,10,Not Out,11,16,1,0,68.750,Adam Zampa,Australia,4,0.25,7,0.4375,Finisher,10
+47,South Africa vs Australia,Australia,Adam Zampa,10,Not Out,11,16,1,0,68.750,Adam Zampa,Australia,4,0.25,7,0.4375,Finisher,47
+10,South Africa vs Australia,Australia,Josh Hazlewood,11,Out,2,2,0,0,100.000,Josh Hazlewood,Australia,0,0,2,1,Finisher,10
+47,South Africa vs Australia,Australia,Josh Hazlewood,11,Out,2,2,0,0,100.000,Josh Hazlewood,Australia,0,0,2,1,Finisher,47
+10,South Africa vs Australia,South Africa,Quinton de Kock,1,Out,3,14,0,0,21.429,Quinton De Kock,South Africa,0,0,3,0.21428571428571427,Opener,10
+47,South Africa vs Australia,South Africa,Quinton de Kock,1,Out,3,14,0,0,21.429,Quinton De Kock,South Africa,0,0,3,0.21428571428571427,Opener,47
+10,South Africa vs Australia,South Africa,Temba Bavuma,2,Out,0,4,0,0,0.000,Temba Bavuma,South Africa,0,0,0,0,Opener,10
+47,South Africa vs Australia,South Africa,Temba Bavuma,2,Out,0,4,0,0,0.000,Temba Bavuma,South Africa,0,0,0,0,Opener,47
+10,South Africa vs Australia,South Africa,Rassie van der Dussen,3,Out,6,31,0,0,19.355,Rassie Van Der Dussen,South Africa,0,0,6,0.1935483870967742,Middle,10
+47,South Africa vs Australia,South Africa,Rassie van der Dussen,3,Out,6,31,0,0,19.355,Rassie Van Der Dussen,South Africa,0,0,6,0.1935483870967742,Middle,47
+10,South Africa vs Australia,South Africa,Aiden Markram,4,Out,10,20,2,0,50.000,Aiden Markram,South Africa,8,0.4,2,0.1,Middle,10
+47,South Africa vs Australia,South Africa,Aiden Markram,4,Out,10,20,2,0,50.000,Aiden Markram,South Africa,8,0.4,2,0.1,Middle,47
+10,South Africa vs Australia,South Africa,Heinrich Klaasen,5,Out,47,48,4,2,97.917,Heinrich Klaasen,South Africa,28,0.5833333333333334,19,0.3958333333333333,Middle,10
+47,South Africa vs Australia,South Africa,Heinrich Klaasen,5,Out,47,48,4,2,97.917,Heinrich Klaasen,South Africa,28,0.5833333333333334,19,0.3958333333333333,Middle,47
+10,South Africa vs Australia,South Africa,David Miller,6,Out,101,116,8,5,87.069,David Miller,South Africa,62,0.5344827586206896,39,0.33620689655172414,Finisher,10
+47,South Africa vs Australia,South Africa,David Miller,6,Out,101,116,8,5,87.069,David Miller,South Africa,62,0.5344827586206896,39,0.33620689655172414,Finisher,47
+10,South Africa vs Australia,South Africa,Marco Jansen,7,Out,0,1,0,0,0.000,Marco Jansen,South Africa,0,0,0,0,Finisher,10
+47,South Africa vs Australia,South Africa,Marco Jansen,7,Out,0,1,0,0,0.000,Marco Jansen,South Africa,0,0,0,0,Finisher,47
+10,South Africa vs Australia,South Africa,Gerald Coetzee,8,Out,19,39,2,0,48.718,Gerald Coetzee,South Africa,8,0.20512820512820512,11,0.28205128205128205,Finisher,10
+47,South Africa vs Australia,South Africa,Gerald Coetzee,8,Out,19,39,2,0,48.718,Gerald Coetzee,South Africa,8,0.20512820512820512,11,0.28205128205128205,Finisher,47
+10,South Africa vs Australia,South Africa,Keshav Maharaj,9,Out,4,8,0,0,50.000,Keshav Maharaj,South Africa,0,0,4,0.5,Finisher,10
+47,South Africa vs Australia,South Africa,Keshav Maharaj,9,Out,4,8,0,0,50.000,Keshav Maharaj,South Africa,0,0,4,0.5,Finisher,47
+10,South Africa vs Australia,South Africa,Kagiso Rabada,10,Out,10,12,0,1,83.333,Kagiso Rabada,South Africa,6,0.5,4,0.3333333333333333,Finisher,10
+47,South Africa vs Australia,South Africa,Kagiso Rabada,10,Out,10,12,0,1,83.333,Kagiso Rabada,South Africa,6,0.5,4,0.3333333333333333,Finisher,47
+10,South Africa vs Australia,South Africa,Tabraiz Shamsi,11,Not Out,1,5,0,0,20.000,Tabraiz Shamsi,South Africa,0,0,1,0.2,Finisher,10
+47,South Africa vs Australia,South Africa,Tabraiz Shamsi,11,Not Out,1,5,0,0,20.000,Tabraiz Shamsi,South Africa,0,0,1,0.2,Finisher,47
+10,South Africa vs Australia,Australia,Travis Head,1,Out,62,48,9,2,129.167,Travis Head,Australia,48,1,14,0.2916666666666667,Opener,10
+47,South Africa vs Australia,Australia,Travis Head,1,Out,62,48,9,2,129.167,Travis Head,Australia,48,1,14,0.2916666666666667,Opener,47
+10,South Africa vs Australia,Australia,David Warner,2,Out,29,18,1,4,161.111,David Warner,Australia,28,1.5555555555555556,1,0.05555555555555555,Opener,10
+47,South Africa vs Australia,Australia,David Warner,2,Out,29,18,1,4,161.111,David Warner,Australia,28,1.5555555555555556,1,0.05555555555555555,Opener,47
+10,South Africa vs Australia,Australia,Mitchell Marsh,3,Out,0,6,0,0,0.000,Mitchell Marsh,Australia,0,0,0,0,Middle,10
+47,South Africa vs Australia,Australia,Mitchell Marsh,3,Out,0,6,0,0,0.000,Mitchell Marsh,Australia,0,0,0,0,Middle,47
+10,South Africa vs Australia,Australia,Steve Smith,4,Out,30,62,2,0,48.387,Steve Smith,Australia,8,0.12903225806451613,22,0.3548387096774194,Middle,10
+47,South Africa vs Australia,Australia,Steve Smith,4,Out,30,62,2,0,48.387,Steve Smith,Australia,8,0.12903225806451613,22,0.3548387096774194,Middle,47
+10,South Africa vs Australia,Australia,Marnus Labuschagne,5,Out,18,31,2,0,58.065,Marnus Labuschagne,Australia,8,0.25806451612903225,10,0.3225806451612903,Middle,10
+47,South Africa vs Australia,Australia,Marnus Labuschagne,5,Out,18,31,2,0,58.065,Marnus Labuschagne,Australia,8,0.25806451612903225,10,0.3225806451612903,Middle,47
+10,South Africa vs Australia,Australia,Glenn Maxwell,6,Out,1,5,0,0,20.000,Glenn Maxwell,Australia,0,0,1,0.2,Finisher,10
+47,South Africa vs Australia,Australia,Glenn Maxwell,6,Out,1,5,0,0,20.000,Glenn Maxwell,Australia,0,0,1,0.2,Finisher,47
+10,South Africa vs Australia,Australia,Josh Inglis,7,Out,28,49,3,0,57.143,Josh Inglis,Australia,12,0.24489795918367346,16,0.32653061224489793,Finisher,10
+47,South Africa vs Australia,Australia,Josh Inglis,7,Out,28,49,3,0,57.143,Josh Inglis,Australia,12,0.24489795918367346,16,0.32653061224489793,Finisher,47
+10,South Africa vs Australia,Australia,Mitchell Starc,8,Not Out,16,38,2,0,42.105,Mitchell Starc,Australia,8,0.21052631578947367,8,0.21052631578947367,Finisher,10
+47,South Africa vs Australia,Australia,Mitchell Starc,8,Not Out,16,38,2,0,42.105,Mitchell Starc,Australia,8,0.21052631578947367,8,0.21052631578947367,Finisher,47
+10,South Africa vs Australia,Australia,Pat Cummins,9,Not Out,14,29,2,0,48.276,Pat Cummins,Australia,8,0.27586206896551724,6,0.20689655172413793,Finisher,10
+47,South Africa vs Australia,Australia,Pat Cummins,9,Not Out,14,29,2,0,48.276,Pat Cummins,Australia,8,0.27586206896551724,6,0.20689655172413793,Finisher,47
+11,Bangladesh vs New Zealand,Bangladesh,Litton Das,1,Out,0,1,0,0,0.000,Litton Das,Bangladesh,0,0,0,0,Opener,11
+11,Bangladesh vs New Zealand,Bangladesh,Tanzid Hasan,2,Out,16,17,4,0,94.118,Tanzid Hasan,Bangladesh,16,0.9411764705882353,0,0,Opener,11
+11,Bangladesh vs New Zealand,Bangladesh,Mehidy Hasan Miraz,3,Out,30,46,4,0,65.217,Mehidy Hasan Miraz,Bangladesh,16,0.34782608695652173,14,0.30434782608695654,Middle,11
+11,Bangladesh vs New Zealand,Bangladesh,Najmul Hossain Shanto,4,Out,7,8,1,0,87.500,Najmul Hossain Shanto,Bangladesh,4,0.5,3,0.375,Middle,11
+11,Bangladesh vs New Zealand,Bangladesh,Shakib Al Hasan,5,Out,40,51,3,2,78.431,Shakib Al Hasan,Bangladesh,24,0.47058823529411764,16,0.3137254901960784,Middle,11
+11,Bangladesh vs New Zealand,Bangladesh,Mushfiqur Rahim,6,Out,66,75,6,2,88.000,Mushfiqur Rahim,Bangladesh,36,0.48,30,0.4,Finisher,11
+11,Bangladesh vs New Zealand,Bangladesh,Towhid Hridoy,7,Out,13,25,0,0,52.000,Towhid Hridoy,Bangladesh,0,0,13,0.52,Finisher,11
+11,Bangladesh vs New Zealand,Bangladesh,Mahmudullah,8,Not Out,41,49,2,2,83.673,Mahmudullah,Bangladesh,20,0.40816326530612246,21,0.42857142857142855,Finisher,11
+11,Bangladesh vs New Zealand,Bangladesh,Taskin Ahmed,9,Out,17,19,0,2,89.474,Taskin Ahmed,Bangladesh,12,0.631578947368421,5,0.2631578947368421,Finisher,11
+11,Bangladesh vs New Zealand,Bangladesh,Mustafizur Rahman,10,Out,4,10,0,0,40.000,Mustafizur Rahman,Bangladesh,0,0,4,0.4,Finisher,11
+11,Bangladesh vs New Zealand,Bangladesh,Shoriful Islam,11,Not Out,2,3,0,0,66.667,Shoriful Islam,Bangladesh,0,0,2,0.6666666666666666,Finisher,11
+11,Bangladesh vs New Zealand,New Zealand,Devon Conway,1,Out,45,59,3,0,76.271,Devon Conway,New Zealand,12,0.2033898305084746,33,0.559322033898305,Opener,11
+11,Bangladesh vs New Zealand,New Zealand,Rachin Ravindra,2,Out,9,13,2,0,69.231,Rachin Ravindra,New Zealand,8,0.6153846153846154,1,0.07692307692307693,Opener,11
+11,Bangladesh vs New Zealand,New Zealand,Kane Williamson,3,Out,78,107,8,1,72.897,Kane Williamson,New Zealand,38,0.35514018691588783,40,0.37383177570093457,Middle,11
+11,Bangladesh vs New Zealand,New Zealand,Daryl Mitchell,4,Not Out,89,67,6,4,132.836,Daryl Mitchell,New Zealand,48,0.7164179104477612,41,0.6119402985074627,Middle,11
+11,Bangladesh vs New Zealand,New Zealand,Glenn Phillips,5,Not Out,16,11,1,1,145.455,Glenn Phillips,New Zealand,10,0.9090909090909091,6,0.5454545454545454,Middle,11
+12,Pakistan vs India,Pakistan,Abdullah Shafique,1,Out,20,24,3,0,83.300,Abdullah Shafique,Pakistan,12,0.5,8,0.3333333333333333,Opener,12
+12,Pakistan vs India,Pakistan,Imam-ul-Haq,2,Out,36,38,6,0,94.700,Imam-Ul-Haq,Pakistan,24,0.631578947368421,12,0.3157894736842105,Opener,12
+12,Pakistan vs India,Pakistan,Babar Azam,3,Out,50,58,7,0,86.200,Babar Azam,Pakistan,28,0.4827586206896552,22,0.3793103448275862,Middle,12
+12,Pakistan vs India,Pakistan,Mohammad Rizwan,4,Out,49,69,7,0,71.000,Mohammad Rizwan,Pakistan,28,0.4057971014492754,21,0.30434782608695654,Middle,12
+12,Pakistan vs India,Pakistan,Saud Shakeel,5,Out,6,10,0,0,60.000,Saud Shakeel,Pakistan,0,0,6,0.6,Middle,12
+12,Pakistan vs India,Pakistan,Iftikhar Ahmed,6,Out,4,4,1,0,100.000,Iftikhar Ahmed,Pakistan,4,1,0,0,Finisher,12
+12,Pakistan vs India,Pakistan,Shadab Khan,7,Out,2,5,0,0,40.000,Shadab Khan,Pakistan,0,0,2,0.4,Finisher,12
+12,Pakistan vs India,Pakistan,Mohammad Nawaz,8,Out,4,14,0,0,28.600,Mohammad Nawaz,Pakistan,0,0,4,0.2857142857142857,Finisher,12
+12,Pakistan vs India,Pakistan,Hasan Ali,9,Out,12,19,2,0,63.200,Hasan Ali,Pakistan,8,0.42105263157894735,4,0.21052631578947367,Finisher,12
+12,Pakistan vs India,Pakistan,Shaheen Afridi,10,Not Out,2,10,0,0,20.000,Shaheen Afridi,Pakistan,0,0,2,0.2,Finisher,12
+12,Pakistan vs India,Pakistan,Haris Rauf,11,Out,2,6,0,0,33.300,Haris Rauf,Pakistan,0,0,2,0.3333333333333333,Finisher,12
+12,Pakistan vs India,India,Rohit Sharma,1,Out,86,63,6,6,136.500,Rohit Sharma,India,60,0.9523809523809523,26,0.4126984126984127,Opener,12
+12,Pakistan vs India,India,Shubman Gill,2,Out,16,11,4,0,145.500,Shubman Gill,India,16,1.4545454545454546,0,0,Opener,12
+12,Pakistan vs India,India,Virat Kohli,3,Out,16,18,3,0,88.900,Virat Kohli,India,12,0.6666666666666666,4,0.2222222222222222,Middle,12
+12,Pakistan vs India,India,Shreyas Iyer,4,Not Out,53,62,3,2,85.500,Shreyas Iyer,India,24,0.3870967741935484,29,0.46774193548387094,Middle,12
+12,Pakistan vs India,India,KL Rahul,5,Not Out,19,29,2,0,65.500,Kl Rahul,India,8,0.27586206896551724,11,0.3793103448275862,Middle,12
+13,Afghanistan vs England,Afghanistan,Rahmanullah Gurbaz,1,Out,80,57,8,4,140.351,Rahmanullah Gurbaz,Afghanistan,56,0.9824561403508771,24,0.42105263157894735,Opener,13
+13,Afghanistan vs England,Afghanistan,Ibrahim Zadran,2,Out,28,48,3,0,58.333,Ibrahim Zadran,Afghanistan,12,0.25,16,0.3333333333333333,Opener,13
+13,Afghanistan vs England,Afghanistan,Rahmat Shah,3,Out,3,8,0,0,37.500,Rahmat Shah,Afghanistan,0,0,3,0.375,Middle,13
+13,Afghanistan vs England,Afghanistan,Hashmatullah Shahidi,4,Out,14,36,0,0,38.889,Hashmatullah Shahidi,Afghanistan,0,0,14,0.3888888888888889,Middle,13
+13,Afghanistan vs England,Afghanistan,Azmatullah Omarzai,5,Out,19,24,1,1,79.167,Azmatullah Omarzai,Afghanistan,10,0.4166666666666667,9,0.375,Middle,13
+13,Afghanistan vs England,Afghanistan,Ikram Alikhil,6,Out,58,66,3,2,87.879,Ikram Alikhil,Afghanistan,24,0.36363636363636365,34,0.5151515151515151,Finisher,13
+13,Afghanistan vs England,Afghanistan,Mohammad Nabi,7,Out,9,15,1,0,60.000,Mohammad Nabi,Afghanistan,4,0.26666666666666666,5,0.3333333333333333,Finisher,13
+13,Afghanistan vs England,Afghanistan,Rashid Khan,8,Out,23,22,3,0,104.545,Rashid Khan,Afghanistan,12,0.5454545454545454,11,0.5,Finisher,13
+13,Afghanistan vs England,Afghanistan,Mujeeb Ur Rahman,9,Out,28,16,3,1,175.000,Mujeeb Ur Rahman,Afghanistan,18,1.125,10,0.625,Finisher,13
+13,Afghanistan vs England,Afghanistan,Naveen-ul-Haq,10,Out,5,6,1,0,83.333,Naveen-Ul-Haq,Afghanistan,4,0.6666666666666666,1,0.16666666666666666,Finisher,13
+13,Afghanistan vs England,Afghanistan,Fazalhaq Farooqi,11,Not Out,2,4,0,0,50.000,Fazalhaq Farooqi,Afghanistan,0,0,2,0.5,Finisher,13
+13,Afghanistan vs England,England,Jonny Bairstow,1,Out,2,4,0,0,50.000,Jonny Bairstow,England,0,0,2,0.5,Opener,13
+13,Afghanistan vs England,England,Dawid Malan,2,Out,32,39,4,0,82.051,Dawid Malan,England,16,0.41025641025641024,16,0.41025641025641024,Opener,13
+13,Afghanistan vs England,England,Joe Root,3,Out,11,17,2,0,64.706,Joe Root,England,8,0.47058823529411764,3,0.17647058823529413,Middle,13
+13,Afghanistan vs England,England,Harry Brook,4,Out,66,61,7,1,108.197,Harry Brook,England,34,0.5573770491803278,32,0.5245901639344263,Middle,13
+13,Afghanistan vs England,England,Jos Buttler,5,Out,9,18,1,0,50.000,Jos Buttler,England,4,0.2222222222222222,5,0.2777777777777778,Middle,13
+13,Afghanistan vs England,England,Liam Livingstone,6,Out,10,14,1,0,71.429,Liam Livingstone,England,4,0.2857142857142857,6,0.42857142857142855,Finisher,13
+13,Afghanistan vs England,England,Sam Curran,7,Out,10,23,0,0,43.478,Sam Curran,England,0,0,10,0.43478260869565216,Finisher,13
+13,Afghanistan vs England,England,Chris Woakes,8,Out,9,26,1,0,34.615,Chris Woakes,England,4,0.15384615384615385,5,0.19230769230769232,Finisher,13
+13,Afghanistan vs England,England,Adil Rashid,9,Out,20,13,2,0,153.846,Adil Rashid,England,8,0.6153846153846154,12,0.9230769230769231,Finisher,13
+13,Afghanistan vs England,England,Mark Wood,10,Out,18,22,3,0,81.818,Mark Wood,England,12,0.5454545454545454,6,0.2727272727272727,Finisher,13
+13,Afghanistan vs England,England,Reece Topley,11,Not Out,15,7,3,0,214.286,Reece Topley,England,12,1.7142857142857142,3,0.42857142857142855,Finisher,13
+14,Sri Lanka vs Australia,Sri Lanka,Pathum Nissanka,1,Out,61,67,8,0,91.045,Pathum Nissanka,Sri Lanka,32,0.47761194029850745,29,0.43283582089552236,Opener,14
+14,Sri Lanka vs Australia,Sri Lanka,Kusal Janith Perera,2,Out,78,82,12,0,95.122,Kusal Janith Perera,Sri Lanka,48,0.5853658536585366,30,0.36585365853658536,Opener,14
+14,Sri Lanka vs Australia,Sri Lanka,Kusal Mendis,3,Out,9,13,0,0,69.231,Kusal Mendis,Sri Lanka,0,0,9,0.6923076923076923,Middle,14
+14,Sri Lanka vs Australia,Sri Lanka,Sadeera Samarawickrama,4,Out,8,8,1,0,100.000,Sadeera Samarawickrama,Sri Lanka,4,0.5,4,0.5,Middle,14
+14,Sri Lanka vs Australia,Sri Lanka,Charith Asalanka,5,Out,25,39,0,1,64.103,Charith Asalanka,Sri Lanka,6,0.15384615384615385,19,0.48717948717948717,Middle,14
+14,Sri Lanka vs Australia,Sri Lanka,Dhananjaya de Silva,6,Out,7,13,1,0,53.846,Dhananjaya De Silva,Sri Lanka,4,0.3076923076923077,3,0.23076923076923078,Finisher,14
+14,Sri Lanka vs Australia,Sri Lanka,Dunith Wellalage,7,Out,2,9,0,0,22.222,Dunith Wellalage,Sri Lanka,0,0,2,0.2222222222222222,Finisher,14
+14,Sri Lanka vs Australia,Sri Lanka,Chamika Karunaratne,8,Out,2,11,0,0,18.182,Chamika Karunaratne,Sri Lanka,0,0,2,0.18181818181818182,Finisher,14
+14,Sri Lanka vs Australia,Sri Lanka,Maheesh Theekshana,9,Out,0,5,0,0,0.000,Maheesh Theekshana,Sri Lanka,0,0,0,0,Finisher,14
+14,Sri Lanka vs Australia,Sri Lanka,Lahiru Kumara,10,Out,4,8,1,0,50.000,Lahiru Kumara,Sri Lanka,4,0.5,0,0,Finisher,14
+14,Sri Lanka vs Australia,Sri Lanka,Dilshan Madushanka,11,Not Out,0,6,0,0,0.000,Dilshan Madushanka,Sri Lanka,0,0,0,0,Finisher,14
+14,Sri Lanka vs Australia,Australia,Mitchell Marsh,1,Out,52,51,9,0,101.961,Mitchell Marsh,Australia,36,0.7058823529411765,16,0.3137254901960784,Opener,14
+14,Sri Lanka vs Australia,Australia,David Warner,2,Out,11,6,0,1,183.333,David Warner,Australia,6,1,5,0.8333333333333334,Opener,14
+14,Sri Lanka vs Australia,Australia,Steve Smith,3,Out,0,5,0,0,0.000,Steve Smith,Australia,0,0,0,0,Middle,14
+14,Sri Lanka vs Australia,Australia,Marnus Labuschagne,4,Out,40,60,2,0,66.667,Marnus Labuschagne,Australia,8,0.13333333333333333,32,0.5333333333333333,Middle,14
+14,Sri Lanka vs Australia,Australia,Josh Inglis,5,Out,58,59,5,1,98.305,Josh Inglis,Australia,26,0.4406779661016949,32,0.5423728813559322,Middle,14
+14,Sri Lanka vs Australia,Australia,Glenn Maxwell,6,Not Out,31,21,4,2,147.619,Glenn Maxwell,Australia,28,1.3333333333333333,3,0.14285714285714285,Finisher,14
+14,Sri Lanka vs Australia,Australia,Marcus Stoinis,7,Not Out,20,10,2,1,200.000,Marcus Stoinis,Australia,14,1.4,6,0.6,Finisher,14
+15,Netherlands vs South Africa,Netherlands,Vikramjit Singh,1,Out,2,16,0,0,12.500,Vikramjit Singh,Netherlands,0,0,2,0.125,Opener,15
+15,Netherlands vs South Africa,Netherlands,Max O'Dowd,2,Out,18,25,4,0,72.000,Max O'dowd,Netherlands,16,0.64,2,0.08,Opener,15
+15,Netherlands vs South Africa,Netherlands,Colin Ackermann,3,Out,12,25,1,0,48.000,Colin Ackermann,Netherlands,4,0.16,8,0.32,Middle,15
+15,Netherlands vs South Africa,Netherlands,Bas de Leede,4,Out,2,7,0,0,28.571,Bas De Leede,Netherlands,0,0,2,0.2857142857142857,Middle,15
+15,Netherlands vs South Africa,Netherlands,Sybrand Engelbrecht,5,Out,19,37,1,1,51.351,Sybrand Engelbrecht,Netherlands,10,0.2702702702702703,9,0.24324324324324326,Middle,15
+15,Netherlands vs South Africa,Netherlands,Teja Nidamanuru,6,Out,20,25,3,0,80.000,Teja Nidamanuru,Netherlands,12,0.48,8,0.32,Finisher,15
+15,Netherlands vs South Africa,Netherlands,Scott Edwards,7,Not Out,78,69,10,1,113.043,Scott Edwards,Netherlands,46,0.6666666666666666,32,0.463768115942029,Finisher,15
+15,Netherlands vs South Africa,Netherlands,Logan van Beek,8,Out,10,27,1,0,37.037,Logan Van Beek,Netherlands,4,0.14814814814814814,6,0.2222222222222222,Finisher,15
+15,Netherlands vs South Africa,Netherlands,Roelof van der Merwe,9,Out,29,19,3,1,152.632,Roelof Van Der Merwe,Netherlands,18,0.9473684210526315,11,0.5789473684210527,Finisher,15
+15,Netherlands vs South Africa,Netherlands,Aryan Dutt,10,Not Out,23,9,0,3,255.556,Aryan Dutt,Netherlands,18,2,5,0.5555555555555556,Finisher,15
+15,Netherlands vs South Africa,South Africa,Temba Bavuma,1,Out,16,31,2,1,51.613,Temba Bavuma,South Africa,14,0.45161290322580644,2,0.06451612903225806,Opener,15
+15,Netherlands vs South Africa,South Africa,Quinton de Kock,2,Out,20,22,3,0,90.909,Quinton De Kock,South Africa,12,0.5454545454545454,8,0.36363636363636365,Opener,15
+15,Netherlands vs South Africa,South Africa,Rassie van der Dussen,3,Out,4,7,0,0,57.143,Rassie Van Der Dussen,South Africa,0,0,4,0.5714285714285714,Middle,15
+15,Netherlands vs South Africa,South Africa,Aiden Markram,4,Out,1,3,0,0,33.333,Aiden Markram,South Africa,0,0,1,0.3333333333333333,Middle,15
+15,Netherlands vs South Africa,South Africa,Heinrich Klaasen,5,Out,28,28,4,0,100.000,Heinrich Klaasen,South Africa,16,0.5714285714285714,12,0.42857142857142855,Middle,15
+15,Netherlands vs South Africa,South Africa,David Miller,6,Out,43,52,4,1,82.692,David Miller,South Africa,22,0.4230769230769231,21,0.40384615384615385,Finisher,15
+15,Netherlands vs South Africa,South Africa,Marco Jansen,7,Out,9,25,0,0,36.000,Marco Jansen,South Africa,0,0,9,0.36,Finisher,15
+15,Netherlands vs South Africa,South Africa,Gerald Coetzee,8,Out,22,23,2,1,95.652,Gerald Coetzee,South Africa,14,0.6086956521739131,8,0.34782608695652173,Finisher,15
+15,Netherlands vs South Africa,South Africa,Keshav Maharaj,9,Out,40,37,5,1,108.108,Keshav Maharaj,South Africa,26,0.7027027027027027,14,0.3783783783783784,Finisher,15
+15,Netherlands vs South Africa,South Africa,Kagiso Rabada,10,Out,9,6,0,1,150.000,Kagiso Rabada,South Africa,6,1,3,0.5,Finisher,15
+15,Netherlands vs South Africa,South Africa,Lungi Ngidi,11,Not Out,7,24,0,0,29.167,Lungi Ngidi,South Africa,0,0,7,0.2916666666666667,Finisher,15
+16,New Zealand vs Afghanistan,New Zealand,Devon Conway,1,Out,20,18,3,0,111.111,Devon Conway,New Zealand,12,0.6666666666666666,8,0.4444444444444444,Opener,16
+16,New Zealand vs Afghanistan,New Zealand,Will Young,2,Out,54,64,4,3,84.375,Will Young,New Zealand,34,0.53125,20,0.3125,Opener,16
+16,New Zealand vs Afghanistan,New Zealand,Rachin Ravindra,3,Out,32,41,2,1,78.049,Rachin Ravindra,New Zealand,14,0.34146341463414637,18,0.43902439024390244,Middle,16
+16,New Zealand vs Afghanistan,New Zealand,Daryl Mitchell,4,Out,1,7,0,0,14.286,Daryl Mitchell,New Zealand,0,0,1,0.14285714285714285,Middle,16
+16,New Zealand vs Afghanistan,New Zealand,Tom Latham,5,Out,68,74,3,2,91.892,Tom Latham,New Zealand,24,0.32432432432432434,44,0.5945945945945946,Middle,16
+16,New Zealand vs Afghanistan,New Zealand,Glenn Phillips,6,Out,71,80,4,4,88.750,Glenn Phillips,New Zealand,40,0.5,31,0.3875,Finisher,16
+16,New Zealand vs Afghanistan,New Zealand,Mark Chapman,7,Not Out,25,12,2,1,208.333,Mark Chapman,New Zealand,14,1.1666666666666667,11,0.9166666666666666,Finisher,16
+16,New Zealand vs Afghanistan,New Zealand,Mitchell Santner,8,Not Out,7,5,1,0,140.000,Mitchell Santner,New Zealand,4,0.8,3,0.6,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Rahmanullah Gurbaz,1,Out,11,21,0,1,52.381,Rahmanullah Gurbaz,Afghanistan,6,0.2857142857142857,5,0.23809523809523808,Opener,16
+16,New Zealand vs Afghanistan,Afghanistan,Ibrahim Zadran,2,Out,14,15,2,0,93.333,Ibrahim Zadran,Afghanistan,8,0.5333333333333333,6,0.4,Opener,16
+16,New Zealand vs Afghanistan,Afghanistan,Rahmat Shah,3,Out,36,62,1,0,58.065,Rahmat Shah,Afghanistan,4,0.06451612903225806,32,0.5161290322580645,Middle,16
+16,New Zealand vs Afghanistan,Afghanistan,Hashmatullah Shahidi,4,Out,8,29,1,0,27.586,Hashmatullah Shahidi,Afghanistan,4,0.13793103448275862,4,0.13793103448275862,Middle,16
+16,New Zealand vs Afghanistan,Afghanistan,Azmatullah Omarzai,5,Out,27,32,2,0,84.375,Azmatullah Omarzai,Afghanistan,8,0.25,19,0.59375,Middle,16
+16,New Zealand vs Afghanistan,Afghanistan,Ikram Alikhil,6,Not Out,19,21,3,0,90.476,Ikram Alikhil,Afghanistan,12,0.5714285714285714,7,0.3333333333333333,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Mohammad Nabi,7,Out,7,9,1,0,77.778,Mohammad Nabi,Afghanistan,4,0.4444444444444444,3,0.3333333333333333,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Rashid Khan,8,Out,8,13,0,1,61.538,Rashid Khan,Afghanistan,6,0.46153846153846156,2,0.15384615384615385,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Mujeeb Ur Rahman,9,Out,4,3,1,0,133.333,Mujeeb Ur Rahman,Afghanistan,4,1.3333333333333333,0,0,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Naveen-ul-Haq,10,Out,0,1,0,0,0.000,Naveen-Ul-Haq,Afghanistan,0,0,0,0,Finisher,16
+16,New Zealand vs Afghanistan,Afghanistan,Fazalhaq Farooqi,11,Out,0,2,0,0,0.000,Fazalhaq Farooqi,Afghanistan,0,0,0,0,Finisher,16
+17,Bangladesh vs India,Bangladesh,Tanzid Hasan,1,Out,51,43,5,3,118.605,Tanzid Hasan,Bangladesh,38,0.8837209302325582,13,0.3023255813953488,Opener,17
+17,Bangladesh vs India,Bangladesh,Litton Das,2,Out,66,82,7,0,80.488,Litton Das,Bangladesh,28,0.34146341463414637,38,0.4634146341463415,Opener,17
+17,Bangladesh vs India,Bangladesh,Najmul Hossain Shanto,3,Out,8,17,0,0,47.059,Najmul Hossain Shanto,Bangladesh,0,0,8,0.47058823529411764,Middle,17
+17,Bangladesh vs India,Bangladesh,Mehidy Hasan Miraz,4,Out,3,13,0,0,23.077,Mehidy Hasan Miraz,Bangladesh,0,0,3,0.23076923076923078,Middle,17
+17,Bangladesh vs India,Bangladesh,Towhid Hridoy,5,Out,16,35,0,0,45.714,Towhid Hridoy,Bangladesh,0,0,16,0.45714285714285713,Middle,17
+17,Bangladesh vs India,Bangladesh,Mushfiqur Rahim,6,Out,38,46,1,1,82.609,Mushfiqur Rahim,Bangladesh,10,0.21739130434782608,28,0.6086956521739131,Finisher,17
+17,Bangladesh vs India,Bangladesh,Mahmudullah,7,Out,46,36,3,3,127.778,Mahmudullah,Bangladesh,30,0.8333333333333334,16,0.4444444444444444,Finisher,17
+17,Bangladesh vs India,Bangladesh,Nasum Ahmed,8,Out,14,18,2,0,77.778,Nasum Ahmed,Bangladesh,8,0.4444444444444444,6,0.3333333333333333,Finisher,17
+17,Bangladesh vs India,Bangladesh,Mustafizur Rahman,9,Not Out,1,7,0,0,14.286,Mustafizur Rahman,Bangladesh,0,0,1,0.14285714285714285,Finisher,17
+17,Bangladesh vs India,Bangladesh,Shoriful Islam,10,Not Out,7,3,0,1,233.333,Shoriful Islam,Bangladesh,6,2,1,0.3333333333333333,Finisher,17
+17,Bangladesh vs India,India,Rohit Sharma,1,Out,48,40,7,2,120.000,Rohit Sharma,India,40,1,8,0.2,Opener,17
+17,Bangladesh vs India,India,Shubman Gill,2,Out,53,55,5,2,96.364,Shubman Gill,India,32,0.5818181818181818,21,0.38181818181818183,Opener,17
+17,Bangladesh vs India,India,Virat Kohli,3,Not Out,103,97,6,4,106.186,Virat Kohli,India,48,0.4948453608247423,55,0.5670103092783505,Middle,17
+17,Bangladesh vs India,India,Shreyas Iyer,4,Out,19,25,2,0,76.000,Shreyas Iyer,India,8,0.32,11,0.44,Middle,17
+17,Bangladesh vs India,India,KL Rahul,5,Not Out,34,34,3,1,100.000,Kl Rahul,India,18,0.5294117647058824,16,0.47058823529411764,Middle,17
+18,Australia vs Pakistan,Australia,David Warner,1,Out,163,124,14,9,131.452,David Warner,Australia,110,0.8870967741935484,53,0.4274193548387097,Opener,18
+18,Australia vs Pakistan,Australia,Mitchell Marsh,2,Out,121,108,10,9,112.037,Mitchell Marsh,Australia,94,0.8703703703703703,27,0.25,Opener,18
+18,Australia vs Pakistan,Australia,Glenn Maxwell,3,Out,0,1,0,0,0.000,Glenn Maxwell,Australia,0,0,0,0,Middle,18
+18,Australia vs Pakistan,Australia,Steve Smith,4,Out,7,9,0,0,77.778,Steve Smith,Australia,0,0,7,0.7777777777777778,Middle,18
+18,Australia vs Pakistan,Australia,Marcus Stoinis,5,Out,21,24,1,1,87.500,Marcus Stoinis,Australia,10,0.4166666666666667,11,0.4583333333333333,Middle,18
+18,Australia vs Pakistan,Australia,Josh Inglis,6,Out,13,9,3,0,144.444,Josh Inglis,Australia,12,1.3333333333333333,1,0.1111111111111111,Finisher,18
+18,Australia vs Pakistan,Australia,Marnus Labuschagne,7,Out,8,12,1,0,66.667,Marnus Labuschagne,Australia,4,0.3333333333333333,4,0.3333333333333333,Finisher,18
+18,Australia vs Pakistan,Australia,Pat Cummins,8,Out,6,8,0,0,75.000,Pat Cummins,Australia,0,0,6,0.75,Finisher,18
+18,Australia vs Pakistan,Australia,Mitchell Starc,9,Out,2,3,0,0,66.667,Mitchell Starc,Australia,0,0,2,0.6666666666666666,Finisher,18
+18,Australia vs Pakistan,Australia,Josh Hazlewood,10,Out,0,1,0,0,0.000,Josh Hazlewood,Australia,0,0,0,0,Finisher,18
+18,Australia vs Pakistan,Australia,Adam Zampa,11,Out,1,1,0,0,100.000,Adam Zampa,Australia,0,0,1,1,Finisher,18
+18,Australia vs Pakistan,Pakistan,Abdullah Shafique,1,Out,64,61,7,2,104.918,Abdullah Shafique,Pakistan,40,0.6557377049180327,24,0.39344262295081966,Opener,18
+18,Australia vs Pakistan,Pakistan,Imam-ul-Haq,2,Out,70,71,10,0,98.592,Imam-Ul-Haq,Pakistan,40,0.5633802816901409,30,0.4225352112676056,Opener,18
+18,Australia vs Pakistan,Pakistan,Babar Azam,3,Out,18,14,3,0,128.571,Babar Azam,Pakistan,12,0.8571428571428571,6,0.42857142857142855,Middle,18
+18,Australia vs Pakistan,Pakistan,Mohammad Rizwan,4,Out,46,40,5,0,115.000,Mohammad Rizwan,Pakistan,20,0.5,26,0.65,Middle,18
+18,Australia vs Pakistan,Pakistan,Saud Shakeel,5,Out,30,31,5,0,96.774,Saud Shakeel,Pakistan,20,0.6451612903225806,10,0.3225806451612903,Middle,18
+18,Australia vs Pakistan,Pakistan,Iftikhar Ahmed,6,Out,26,20,0,3,130.000,Iftikhar Ahmed,Pakistan,18,0.9,8,0.4,Finisher,18
+18,Australia vs Pakistan,Pakistan,Mohammad Nawaz,7,Out,14,16,0,1,87.500,Mohammad Nawaz,Pakistan,6,0.375,8,0.5,Finisher,18
+18,Australia vs Pakistan,Pakistan,Usama Mir,8,Out,0,3,0,0,0.000,Usama Mir,Pakistan,0,0,0,0,Finisher,18
+18,Australia vs Pakistan,Pakistan,Shaheen Afridi,9,Out,10,8,2,0,125.000,Shaheen Afridi,Pakistan,8,1,2,0.25,Finisher,18
+18,Australia vs Pakistan,Pakistan,Hasan Ali,10,Out,8,8,2,0,100.000,Hasan Ali,Pakistan,8,1,0,0,Finisher,18
+18,Australia vs Pakistan,Pakistan,Haris Rauf,11,Not Out,0,1,0,0,0.000,Haris Rauf,Pakistan,0,0,0,0,Finisher,18
+19,Netherlands vs Sri Lanka,Netherlands,Vikramjit Singh,1,Out,4,13,1,0,30.769,Vikramjit Singh,Netherlands,4,0.3076923076923077,0,0,Opener,19
+19,Netherlands vs Sri Lanka,Netherlands,Max O'Dowd,2,Out,16,27,1,1,59.259,Max O'dowd,Netherlands,10,0.37037037037037035,6,0.2222222222222222,Opener,19
+19,Netherlands vs Sri Lanka,Netherlands,Colin Ackermann,3,Out,29,31,5,0,93.548,Colin Ackermann,Netherlands,20,0.6451612903225806,9,0.2903225806451613,Middle,19
+19,Netherlands vs Sri Lanka,Netherlands,Bas de Leede,4,Out,6,21,0,0,28.571,Bas De Leede,Netherlands,0,0,6,0.2857142857142857,Middle,19
+19,Netherlands vs Sri Lanka,Netherlands,Teja Nidamanuru,5,Out,9,16,0,0,56.250,Teja Nidamanuru,Netherlands,0,0,9,0.5625,Middle,19
+19,Netherlands vs Sri Lanka,Netherlands,Scott Edwards,6,Out,16,16,0,0,100.000,Scott Edwards,Netherlands,0,0,16,1,Finisher,19
+19,Netherlands vs Sri Lanka,Netherlands,Sybrand Engelbrecht,7,Out,70,82,4,1,85.366,Sybrand Engelbrecht,Netherlands,22,0.2682926829268293,48,0.5853658536585366,Finisher,19
+19,Netherlands vs Sri Lanka,Netherlands,Logan van Beek,8,Out,59,75,1,1,78.667,Logan Van Beek,Netherlands,10,0.13333333333333333,49,0.6533333333333333,Finisher,19
+19,Netherlands vs Sri Lanka,Netherlands,Roelof van der Merwe,9,Out,7,7,0,0,100.000,Roelof Van Der Merwe,Netherlands,0,0,7,1,Finisher,19
+19,Netherlands vs Sri Lanka,Netherlands,Aryan Dutt,10,Not Out,9,6,1,0,150.000,Aryan Dutt,Netherlands,4,0.6666666666666666,5,0.8333333333333334,Finisher,19
+19,Netherlands vs Sri Lanka,Netherlands,Paul van Meekeren,11,Out,4,5,0,0,80.000,Paul Van Meekeren,Netherlands,0,0,4,0.8,Finisher,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Pathum Nissanka,1,Out,54,52,9,0,103.846,Pathum Nissanka,Sri Lanka,36,0.6923076923076923,18,0.34615384615384615,Opener,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Kusal Janith Perera,2,Out,5,8,1,0,62.500,Kusal Janith Perera,Sri Lanka,4,0.5,1,0.125,Opener,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Kusal Mendis,3,Out,11,17,2,0,64.706,Kusal Mendis,Sri Lanka,8,0.47058823529411764,3,0.17647058823529413,Middle,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Sadeera Samarawickrama,4,Not Out,91,107,7,0,85.047,Sadeera Samarawickrama,Sri Lanka,28,0.2616822429906542,63,0.5887850467289719,Middle,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Charith Asalanka,5,Out,44,66,2,1,66.667,Charith Asalanka,Sri Lanka,14,0.21212121212121213,30,0.45454545454545453,Middle,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Dhananjaya de Silva,6,Out,30,37,1,2,81.081,Dhananjaya De Silva,Sri Lanka,16,0.43243243243243246,14,0.3783783783783784,Finisher,19
+19,Netherlands vs Sri Lanka,Sri Lanka,Dushan Hemantha,7,Not Out,4,3,1,0,133.333,Dushan Hemantha,Sri Lanka,4,1.3333333333333333,0,0,Finisher,19
+20,South Africa vs England,South Africa,Quinton de Kock,1,Out,4,2,1,0,200.000,Quinton De Kock,South Africa,4,2,0,0,Opener,20
+20,South Africa vs England,South Africa,Reeza Hendricks,2,Out,85,75,9,3,113.333,Reeza Hendricks,South Africa,54,0.72,31,0.41333333333333333,Opener,20
+20,South Africa vs England,South Africa,Rassie van der Dussen,3,Out,60,61,8,0,98.361,Rassie Van Der Dussen,South Africa,32,0.5245901639344263,28,0.45901639344262296,Middle,20
+20,South Africa vs England,South Africa,Aiden Markram,4,Out,42,44,4,0,95.455,Aiden Markram,South Africa,16,0.36363636363636365,26,0.5909090909090909,Middle,20
+20,South Africa vs England,South Africa,Heinrich Klaasen,5,Out,109,67,12,4,162.687,Heinrich Klaasen,South Africa,72,1.0746268656716418,37,0.5522388059701493,Middle,20
+20,South Africa vs England,South Africa,David Miller,6,Out,5,6,1,0,83.333,David Miller,South Africa,4,0.6666666666666666,1,0.16666666666666666,Finisher,20
+20,South Africa vs England,South Africa,Marco Jansen,7,Not Out,75,42,3,6,178.571,Marco Jansen,South Africa,48,1.1428571428571428,27,0.6428571428571429,Finisher,20
+20,South Africa vs England,South Africa,Gerald Coetzee,8,Out,3,3,0,0,100.000,Gerald Coetzee,South Africa,0,0,3,1,Finisher,20
+20,South Africa vs England,South Africa,Keshav Maharaj,9,Not Out,1,1,0,0,100.000,Keshav Maharaj,South Africa,0,0,1,1,Finisher,20
+20,South Africa vs England,England,Jonny Bairstow,1,Out,10,12,1,1,83.300,Jonny Bairstow,England,10,0.8333333333333334,0,0,Opener,20
+20,South Africa vs England,England,Dawid Malan,2,Out,6,11,1,0,54.500,Dawid Malan,England,4,0.36363636363636365,2,0.18181818181818182,Opener,20
+20,South Africa vs England,England,Joe Root,3,Out,2,6,0,0,33.300,Joe Root,England,0,0,2,0.3333333333333333,Middle,20
+20,South Africa vs England,England,Ben Stokes,4,Out,5,8,1,0,62.500,Ben Stokes,England,4,0.5,1,0.125,Middle,20
+20,South Africa vs England,England,Harry Brook,5,Out,17,25,2,1,68.000,Harry Brook,England,14,0.56,3,0.12,Middle,20
+20,South Africa vs England,England,Jos Buttler,6,Out,15,7,2,1,214.300,Jos Buttler,England,14,2,1,0.14285714285714285,Finisher,20
+20,South Africa vs England,England,David Willey,7,Out,12,12,1,1,100.000,David Willey,England,10,0.8333333333333334,2,0.16666666666666666,Finisher,20
+20,South Africa vs England,England,Adil Rashid,8,Out,10,14,1,0,71.400,Adil Rashid,England,4,0.2857142857142857,6,0.42857142857142855,Finisher,20
+20,South Africa vs England,England,Gus Atkinson,9,Out,35,21,7,0,166.700,Gus Atkinson,England,28,1.3333333333333333,7,0.3333333333333333,Finisher,20
+20,South Africa vs England,England,Mark Wood,10,Not Out,43,17,2,5,252.900,Mark Wood,England,38,2.235294117647059,5,0.29411764705882354,Finisher,20
+20,South Africa vs England,England,Reece Topley,11,Out,0,0,0,0,---,Reece Topley,England,0,,0,,Finisher,20
+21,New Zealand vs India,New Zealand,Devon Conway,1,Out,0,9,0,0,0.000,Devon Conway,New Zealand,0,0,0,0,Opener,21
+21,New Zealand vs India,New Zealand,Will Young,2,Out,17,27,3,0,62.963,Will Young,New Zealand,12,0.4444444444444444,5,0.18518518518518517,Opener,21
+21,New Zealand vs India,New Zealand,Rachin Ravindra,3,Out,75,87,6,1,86.207,Rachin Ravindra,New Zealand,30,0.3448275862068966,45,0.5172413793103449,Middle,21
+21,New Zealand vs India,New Zealand,Daryl Mitchell,4,Out,130,127,9,5,102.362,Daryl Mitchell,New Zealand,66,0.5196850393700787,64,0.5039370078740157,Middle,21
+21,New Zealand vs India,New Zealand,Tom Latham,5,Out,5,7,1,0,71.429,Tom Latham,New Zealand,4,0.5714285714285714,1,0.14285714285714285,Middle,21
+21,New Zealand vs India,New Zealand,Glenn Phillips,6,Out,23,26,0,1,88.462,Glenn Phillips,New Zealand,6,0.23076923076923078,17,0.6538461538461539,Finisher,21
+21,New Zealand vs India,New Zealand,Mark Chapman,7,Out,6,8,0,0,75.000,Mark Chapman,New Zealand,0,0,6,0.75,Finisher,21
+21,New Zealand vs India,New Zealand,Mitchell Santner,8,Out,1,2,0,0,50.000,Mitchell Santner,New Zealand,0,0,1,0.5,Finisher,21
+21,New Zealand vs India,New Zealand,Matt Henry,9,Out,0,1,0,0,0.000,Matt Henry,New Zealand,0,0,0,0,Finisher,21
+21,New Zealand vs India,New Zealand,Lockie Ferguson,10,Out,1,5,0,0,20.000,Lockie Ferguson,New Zealand,0,0,1,0.2,Finisher,21
+21,New Zealand vs India,New Zealand,Trent Boult,11,Out,0,1,0,0,0.000,Trent Boult,New Zealand,0,0,0,0,Finisher,21
+21,New Zealand vs India,India,Rohit Sharma,1,Out,46,40,4,4,115.000,Rohit Sharma,India,40,1,6,0.15,Opener,21
+21,New Zealand vs India,India,Shubman Gill,2,Out,26,31,5,0,83.900,Shubman Gill,India,20,0.6451612903225806,6,0.1935483870967742,Opener,21
+21,New Zealand vs India,India,Virat Kohli,3,Out,95,104,8,2,91.300,Virat Kohli,India,44,0.4230769230769231,51,0.49038461538461536,Middle,21
+21,New Zealand vs India,India,Shreyas Iyer,4,Out,33,29,6,0,113.800,Shreyas Iyer,India,24,0.8275862068965517,9,0.3103448275862069,Middle,21
+21,New Zealand vs India,India,KL Rahul,5,Out,27,35,3,0,77.100,Kl Rahul,India,12,0.34285714285714286,15,0.42857142857142855,Middle,21
+21,New Zealand vs India,India,Suryakumar Yadav,6,Out,2,4,0,0,50.000,Suryakumar Yadav,India,0,0,2,0.5,Finisher,21
+21,New Zealand vs India,India,Ravindra Jadeja,7,Not Out,39,44,3,1,88.600,Ravindra Jadeja,India,18,0.4090909090909091,21,0.4772727272727273,Finisher,21
+21,New Zealand vs India,India,Mohammed Shami,8,Not Out,1,1,0,0,100.000,Mohammed Shami,India,0,0,1,1,Finisher,21
+22,Pakistan vs Afghanistan,Pakistan,Abdullah Shafique,1,Out,58,75,5,2,77.333,Abdullah Shafique,Pakistan,32,0.4266666666666667,26,0.3466666666666667,Opener,22
+22,Pakistan vs Afghanistan,Pakistan,Imam-ul-Haq,2,Out,17,22,2,0,77.273,Imam-Ul-Haq,Pakistan,8,0.36363636363636365,9,0.4090909090909091,Opener,22
+22,Pakistan vs Afghanistan,Pakistan,Babar Azam,3,Out,74,92,4,1,80.435,Babar Azam,Pakistan,22,0.2391304347826087,52,0.5652173913043478,Middle,22
+22,Pakistan vs Afghanistan,Pakistan,Mohammad Rizwan,4,Out,8,10,0,1,80.000,Mohammad Rizwan,Pakistan,6,0.6,2,0.2,Middle,22
+22,Pakistan vs Afghanistan,Pakistan,Saud Shakeel,5,Out,25,34,3,0,73.529,Saud Shakeel,Pakistan,12,0.35294117647058826,13,0.38235294117647056,Middle,22
+22,Pakistan vs Afghanistan,Pakistan,Shadab Khan,6,Out,40,38,1,1,105.263,Shadab Khan,Pakistan,10,0.2631578947368421,30,0.7894736842105263,Finisher,22
+22,Pakistan vs Afghanistan,Pakistan,Iftikhar Ahmed,7,Out,40,27,2,4,148.148,Iftikhar Ahmed,Pakistan,32,1.1851851851851851,8,0.2962962962962963,Finisher,22
+22,Pakistan vs Afghanistan,Pakistan,Shaheen Afridi,8,Not Out,3,3,0,0,100.000,Shaheen Afridi,Pakistan,0,0,3,1,Finisher,22
+22,Pakistan vs Afghanistan,Afghanistan,Rahmanullah Gurbaz,1,Out,65,53,9,1,122.642,Rahmanullah Gurbaz,Afghanistan,42,0.7924528301886793,23,0.4339622641509434,Opener,22
+22,Pakistan vs Afghanistan,Afghanistan,Ibrahim Zadran,2,Out,87,113,10,0,76.991,Ibrahim Zadran,Afghanistan,40,0.35398230088495575,47,0.415929203539823,Opener,22
+22,Pakistan vs Afghanistan,Afghanistan,Rahmat Shah,3,Not Out,77,84,5,2,91.667,Rahmat Shah,Afghanistan,32,0.38095238095238093,45,0.5357142857142857,Middle,22
+22,Pakistan vs Afghanistan,Afghanistan,Hashmatullah Shahidi,4,Not Out,48,45,4,0,106.667,Hashmatullah Shahidi,Afghanistan,16,0.35555555555555557,32,0.7111111111111111,Middle,22
+23,South Africa vs Bangladesh,South Africa,Quinton de Kock,1,Out,174,140,15,7,124.286,Quinton De Kock,South Africa,102,0.7285714285714285,72,0.5142857142857142,Opener,23
+23,South Africa vs Bangladesh,South Africa,Reeza Hendricks,2,Out,12,19,1,0,63.158,Reeza Hendricks,South Africa,4,0.21052631578947367,8,0.42105263157894735,Opener,23
+23,South Africa vs Bangladesh,South Africa,Rassie van der Dussen,3,Out,1,7,0,0,14.286,Rassie Van Der Dussen,South Africa,0,0,1,0.14285714285714285,Middle,23
+23,South Africa vs Bangladesh,South Africa,Aiden Markram,4,Out,60,69,7,0,86.957,Aiden Markram,South Africa,28,0.4057971014492754,32,0.463768115942029,Middle,23
+23,South Africa vs Bangladesh,South Africa,Heinrich Klaasen,5,Out,90,49,2,8,183.673,Heinrich Klaasen,South Africa,56,1.1428571428571428,34,0.6938775510204082,Middle,23
+23,South Africa vs Bangladesh,South Africa,David Miller,6,Not Out,34,15,1,4,226.667,David Miller,South Africa,28,1.8666666666666667,6,0.4,Finisher,23
+23,South Africa vs Bangladesh,South Africa,Marco Jansen,7,Not Out,1,1,0,0,100.000,Marco Jansen,South Africa,0,0,1,1,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Tanzid Hasan,1,Out,12,17,1,0,70.588,Tanzid Hasan,Bangladesh,4,0.23529411764705882,8,0.47058823529411764,Opener,23
+23,South Africa vs Bangladesh,Bangladesh,Litton Das,2,Out,22,44,3,1,50.000,Litton Das,Bangladesh,18,0.4090909090909091,4,0.09090909090909091,Opener,23
+23,South Africa vs Bangladesh,Bangladesh,Najmul Hossain Shanto,3,Out,0,1,0,0,0.000,Najmul Hossain Shanto,Bangladesh,0,0,0,0,Middle,23
+23,South Africa vs Bangladesh,Bangladesh,Shakib Al Hasan,4,Out,1,4,0,0,25.000,Shakib Al Hasan,Bangladesh,0,0,1,0.25,Middle,23
+23,South Africa vs Bangladesh,Bangladesh,Mushfiqur Rahim,5,Out,8,17,1,0,47.059,Mushfiqur Rahim,Bangladesh,4,0.23529411764705882,4,0.23529411764705882,Middle,23
+23,South Africa vs Bangladesh,Bangladesh,Mahmudullah,6,Out,111,111,11,4,100.000,Mahmudullah,Bangladesh,68,0.6126126126126126,43,0.38738738738738737,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Mehidy Hasan Miraz,7,Out,11,19,1,0,57.895,Mehidy Hasan Miraz,Bangladesh,4,0.21052631578947367,7,0.3684210526315789,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Nasum Ahmed,8,Out,19,19,3,0,100.000,Nasum Ahmed,Bangladesh,12,0.631578947368421,7,0.3684210526315789,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Hasan Mahmud,9,Out,15,25,2,0,60.000,Hasan Mahmud,Bangladesh,8,0.32,7,0.28,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Mustafizur Rahman,10,Out,11,21,2,0,52.381,Mustafizur Rahman,Bangladesh,8,0.38095238095238093,3,0.14285714285714285,Finisher,23
+23,South Africa vs Bangladesh,Bangladesh,Shoriful Islam,11,Not Out,6,4,1,0,150.000,Shoriful Islam,Bangladesh,4,1,2,0.5,Finisher,23
+24,Australia vs Netherlands,Australia,Mitchell Marsh,1,Out,9,15,2,0,60.000,Mitchell Marsh,Australia,8,0.5333333333333333,1,0.06666666666666667,Opener,24
+24,Australia vs Netherlands,Australia,David Warner,2,Out,104,93,11,3,111.828,David Warner,Australia,62,0.6666666666666666,42,0.45161290322580644,Opener,24
+24,Australia vs Netherlands,Australia,Steve Smith,3,Out,71,68,9,1,104.412,Steve Smith,Australia,42,0.6176470588235294,29,0.4264705882352941,Middle,24
+24,Australia vs Netherlands,Australia,Marnus Labuschagne,4,Out,62,47,7,2,131.915,Marnus Labuschagne,Australia,40,0.851063829787234,22,0.46808510638297873,Middle,24
+24,Australia vs Netherlands,Australia,Josh Inglis,5,Out,14,12,1,1,116.667,Josh Inglis,Australia,10,0.8333333333333334,4,0.3333333333333333,Middle,24
+24,Australia vs Netherlands,Australia,Glenn Maxwell,6,Out,106,44,9,8,240.909,Glenn Maxwell,Australia,84,1.9090909090909092,22,0.5,Finisher,24
+24,Australia vs Netherlands,Australia,Cameron Green,7,Out,8,11,1,0,72.727,Cameron Green,Australia,4,0.36363636363636365,4,0.36363636363636365,Finisher,24
+24,Australia vs Netherlands,Australia,Pat Cummins,8,Not Out,12,9,2,0,133.333,Pat Cummins,Australia,8,0.8888888888888888,4,0.4444444444444444,Finisher,24
+24,Australia vs Netherlands,Australia,Mitchell Starc,9,Out,0,1,0,0,0.000,Mitchell Starc,Australia,0,0,0,0,Finisher,24
+24,Australia vs Netherlands,Australia,Adam Zampa,10,Not Out,1,1,0,0,100.000,Adam Zampa,Australia,0,0,1,1,Finisher,24
+24,Australia vs Netherlands,Netherlands,Vikramjit Singh,1,Out,25,25,6,0,100.000,Vikramjit Singh,Netherlands,24,0.96,1,0.04,Opener,24
+24,Australia vs Netherlands,Netherlands,Max O'Dowd,2,Out,6,9,1,0,66.667,Max O'dowd,Netherlands,4,0.4444444444444444,2,0.2222222222222222,Opener,24
+24,Australia vs Netherlands,Netherlands,Colin Ackermann,3,Out,10,11,2,0,90.909,Colin Ackermann,Netherlands,8,0.7272727272727273,2,0.18181818181818182,Middle,24
+24,Australia vs Netherlands,Netherlands,Sybrand Engelbrecht,4,Out,11,21,1,0,52.381,Sybrand Engelbrecht,Netherlands,4,0.19047619047619047,7,0.3333333333333333,Middle,24
+24,Australia vs Netherlands,Netherlands,Bas de Leede,5,Out,4,7,1,0,57.143,Bas De Leede,Netherlands,4,0.5714285714285714,0,0,Middle,24
+24,Australia vs Netherlands,Netherlands,Scott Edwards,6,Not Out,12,22,0,0,54.545,Scott Edwards,Netherlands,0,0,12,0.5454545454545454,Finisher,24
+24,Australia vs Netherlands,Netherlands,Teja Nidamanuru,7,Out,14,18,2,0,77.778,Teja Nidamanuru,Netherlands,8,0.4444444444444444,6,0.3333333333333333,Finisher,24
+24,Australia vs Netherlands,Netherlands,Logan van Beek,8,Out,0,3,0,0,0.000,Logan Van Beek,Netherlands,0,0,0,0,Finisher,24
+24,Australia vs Netherlands,Netherlands,Roelof van der Merwe,9,Out,0,1,0,0,0.000,Roelof Van Der Merwe,Netherlands,0,0,0,0,Finisher,24
+24,Australia vs Netherlands,Netherlands,Aryan Dutt,10,Out,1,8,0,0,12.500,Aryan Dutt,Netherlands,0,0,1,0.125,Finisher,24
+24,Australia vs Netherlands,Netherlands,Paul van Meekeren,11,Out,0,1,0,0,0.000,Paul Van Meekeren,Netherlands,0,0,0,0,Finisher,24
+25,England vs Sri Lanka,England,Jonny Bairstow,1,Out,30,31,3,0,96.774,Jonny Bairstow,England,12,0.3870967741935484,18,0.5806451612903226,Opener,25
+25,England vs Sri Lanka,England,Dawid Malan,2,Out,28,25,6,0,112.000,Dawid Malan,England,24,0.96,4,0.16,Opener,25
+25,England vs Sri Lanka,England,Joe Root,3,Out,3,10,0,0,30.000,Joe Root,England,0,0,3,0.3,Middle,25
+25,England vs Sri Lanka,England,Ben Stokes,4,Out,43,73,6,0,58.904,Ben Stokes,England,24,0.3287671232876712,19,0.2602739726027397,Middle,25
+25,England vs Sri Lanka,England,Jos Buttler,5,Out,8,6,1,0,133.333,Jos Buttler,England,4,0.6666666666666666,4,0.6666666666666666,Middle,25
+25,England vs Sri Lanka,England,Liam Livingstone,6,Out,1,6,0,0,16.667,Liam Livingstone,England,0,0,1,0.16666666666666666,Finisher,25
+25,England vs Sri Lanka,England,Moeen Ali,7,Out,15,15,1,0,100.000,Moeen Ali,England,4,0.26666666666666666,11,0.7333333333333333,Finisher,25
+25,England vs Sri Lanka,England,Chris Woakes,8,Out,0,4,0,0,0.000,Chris Woakes,England,0,0,0,0,Finisher,25
+25,England vs Sri Lanka,England,David Willey,9,Not Out,14,17,1,1,82.353,David Willey,England,10,0.5882352941176471,4,0.23529411764705882,Finisher,25
+25,England vs Sri Lanka,England,Adil Rashid,10,Out,2,7,0,0,28.571,Adil Rashid,England,0,0,2,0.2857142857142857,Finisher,25
+25,England vs Sri Lanka,England,Mark Wood,11,Out,5,6,1,0,83.333,Mark Wood,England,4,0.6666666666666666,1,0.16666666666666666,Finisher,25
+25,England vs Sri Lanka,Sri Lanka,Pathum Nissanka,1,Not Out,77,83,7,2,92.771,Pathum Nissanka,Sri Lanka,40,0.4819277108433735,37,0.4457831325301205,Opener,25
+25,England vs Sri Lanka,Sri Lanka,Kusal Janith Perera,2,Out,4,5,1,0,80.000,Kusal Janith Perera,Sri Lanka,4,0.8,0,0,Opener,25
+25,England vs Sri Lanka,Sri Lanka,Kusal Mendis,3,Out,11,12,2,0,91.667,Kusal Mendis,Sri Lanka,8,0.6666666666666666,3,0.25,Middle,25
+25,England vs Sri Lanka,Sri Lanka,Sadeera Samarawickrama,4,Not Out,65,54,7,1,120.370,Sadeera Samarawickrama,Sri Lanka,34,0.6296296296296297,31,0.5740740740740741,Middle,25
+26,Pakistan vs South Africa,Pakistan,Abdullah Shafique,1,Out,9,17,1,0,52.900,Abdullah Shafique,Pakistan,4,0.23529411764705882,5,0.29411764705882354,Opener,26
+26,Pakistan vs South Africa,Pakistan,Imam-ul-Haq,2,Out,12,18,2,0,66.700,Imam-Ul-Haq,Pakistan,8,0.4444444444444444,4,0.2222222222222222,Opener,26
+26,Pakistan vs South Africa,Pakistan,Babar Azam,3,Out,50,65,4,1,76.900,Babar Azam,Pakistan,22,0.3384615384615385,28,0.4307692307692308,Middle,26
+26,Pakistan vs South Africa,Pakistan,Mohammad Rizwan,4,Out,31,27,4,1,114.800,Mohammad Rizwan,Pakistan,22,0.8148148148148148,9,0.3333333333333333,Middle,26
+26,Pakistan vs South Africa,Pakistan,Iftikhar Ahmed,5,Out,21,31,1,1,67.700,Iftikhar Ahmed,Pakistan,10,0.3225806451612903,11,0.3548387096774194,Middle,26
+26,Pakistan vs South Africa,Pakistan,Saud Shakeel,6,Out,52,52,7,0,100.000,Saud Shakeel,Pakistan,28,0.5384615384615384,24,0.46153846153846156,Finisher,26
+26,Pakistan vs South Africa,Pakistan,Shadab Khan,7,Out,43,36,3,2,119.400,Shadab Khan,Pakistan,24,0.6666666666666666,19,0.5277777777777778,Finisher,26
+26,Pakistan vs South Africa,Pakistan,Mohammad Nawaz,8,Out,24,24,1,2,100.000,Mohammad Nawaz,Pakistan,16,0.6666666666666666,8,0.3333333333333333,Finisher,26
+26,Pakistan vs South Africa,Pakistan,Shaheen Afridi,9,Out,2,4,0,0,50.000,Shaheen Afridi,Pakistan,0,0,2,0.5,Finisher,26
+26,Pakistan vs South Africa,Pakistan,Mohammad Wasim Jr,10,Out,7,9,0,1,77.800,Mohammad Wasim Jr,Pakistan,6,0.6666666666666666,1,0.1111111111111111,Finisher,26
+26,Pakistan vs South Africa,Pakistan,Haris Rauf,11,Not Out,0,1,0,0,0.000,Haris Rauf,Pakistan,0,0,0,0,Finisher,26
+26,Pakistan vs South Africa,South Africa,Temba Bavuma,1,Out,28,27,4,1,103.700,Temba Bavuma,South Africa,22,0.8148148148148148,6,0.2222222222222222,Opener,26
+26,Pakistan vs South Africa,South Africa,Quinton de Kock,2,Out,24,14,5,0,171.400,Quinton De Kock,South Africa,20,1.4285714285714286,4,0.2857142857142857,Opener,26
+26,Pakistan vs South Africa,South Africa,Rassie van der Dussen,3,Out,21,39,0,0,53.800,Rassie Van Der Dussen,South Africa,0,0,21,0.5384615384615384,Middle,26
+26,Pakistan vs South Africa,South Africa,Aiden Markram,4,Out,91,93,7,3,97.800,Aiden Markram,South Africa,46,0.4946236559139785,45,0.4838709677419355,Middle,26
+26,Pakistan vs South Africa,South Africa,Heinrich Klaasen,5,Out,12,10,0,1,120.000,Heinrich Klaasen,South Africa,6,0.6,6,0.6,Middle,26
+26,Pakistan vs South Africa,South Africa,David Miller,6,Out,29,33,2,2,87.900,David Miller,South Africa,20,0.6060606060606061,9,0.2727272727272727,Finisher,26
+26,Pakistan vs South Africa,South Africa,Marco Jansen,7,Out,20,14,2,1,142.900,Marco Jansen,South Africa,14,1,6,0.42857142857142855,Finisher,26
+26,Pakistan vs South Africa,South Africa,Gerald Coetzee,8,Out,10,13,0,0,76.900,Gerald Coetzee,South Africa,0,0,10,0.7692307692307693,Finisher,26
+26,Pakistan vs South Africa,South Africa,Keshav Maharaj,9,Not Out,7,21,1,0,33.300,Keshav Maharaj,South Africa,4,0.19047619047619047,3,0.14285714285714285,Finisher,26
+26,Pakistan vs South Africa,South Africa,Lungi Ngidi,10,Out,4,14,0,0,28.600,Lungi Ngidi,South Africa,0,0,4,0.2857142857142857,Finisher,26
+26,Pakistan vs South Africa,South Africa,Tabraiz Shamsi,11,Not Out,4,6,0,0,66.700,Tabraiz Shamsi,South Africa,0,0,4,0.6666666666666666,Finisher,26
+27,Australia vs New Zealand,Australia,David Warner,1,Out,81,65,5,6,124.600,David Warner,Australia,56,0.8615384615384616,25,0.38461538461538464,Opener,27
+27,Australia vs New Zealand,Australia,Travis Head,2,Out,109,67,10,7,162.700,Travis Head,Australia,82,1.2238805970149254,27,0.40298507462686567,Opener,27
+27,Australia vs New Zealand,Australia,Mitchell Marsh,3,Out,36,51,2,0,70.600,Mitchell Marsh,Australia,8,0.1568627450980392,28,0.5490196078431373,Middle,27
+27,Australia vs New Zealand,Australia,Steve Smith,4,Out,18,17,2,0,105.900,Steve Smith,Australia,8,0.47058823529411764,10,0.5882352941176471,Middle,27
+27,Australia vs New Zealand,Australia,Marnus Labuschagne,5,Out,18,26,2,0,69.200,Marnus Labuschagne,Australia,8,0.3076923076923077,10,0.38461538461538464,Middle,27
+27,Australia vs New Zealand,Australia,Glenn Maxwell,6,Out,41,24,5,2,170.800,Glenn Maxwell,Australia,32,1.3333333333333333,9,0.375,Finisher,27
+27,Australia vs New Zealand,Australia,Josh Inglis,7,Out,38,28,4,1,135.700,Josh Inglis,Australia,22,0.7857142857142857,16,0.5714285714285714,Finisher,27
+27,Australia vs New Zealand,Australia,Pat Cummins,8,Out,37,14,2,4,264.300,Pat Cummins,Australia,32,2.2857142857142856,5,0.35714285714285715,Finisher,27
+27,Australia vs New Zealand,Australia,Mitchell Starc,9,Out,1,3,0,0,33.300,Mitchell Starc,Australia,0,0,1,0.3333333333333333,Finisher,27
+27,Australia vs New Zealand,Australia,Adam Zampa,10,Out,0,3,0,0,0.000,Adam Zampa,Australia,0,0,0,0,Finisher,27
+27,Australia vs New Zealand,Australia,Josh Hazlewood,11,Not Out,0,0,0,0,---,Josh Hazlewood,Australia,0,,0,,Finisher,27
+27,Australia vs New Zealand,New Zealand,Devon Conway,1,Out,28,17,6,0,164.700,Devon Conway,New Zealand,24,1.411764705882353,4,0.23529411764705882,Opener,27
+27,Australia vs New Zealand,New Zealand,Will Young,2,Out,32,37,4,1,86.500,Will Young,New Zealand,22,0.5945945945945946,10,0.2702702702702703,Opener,27
+27,Australia vs New Zealand,New Zealand,Rachin Ravindra,3,Out,116,89,9,5,130.300,Rachin Ravindra,New Zealand,66,0.7415730337078652,50,0.5617977528089888,Middle,27
+27,Australia vs New Zealand,New Zealand,Daryl Mitchell,4,Out,54,51,6,1,105.900,Daryl Mitchell,New Zealand,30,0.5882352941176471,24,0.47058823529411764,Middle,27
+27,Australia vs New Zealand,New Zealand,Tom Latham,5,Out,21,22,2,0,95.500,Tom Latham,New Zealand,8,0.36363636363636365,13,0.5909090909090909,Middle,27
+27,Australia vs New Zealand,New Zealand,Glenn Phillips,6,Out,12,16,1,0,75.000,Glenn Phillips,New Zealand,4,0.25,8,0.5,Finisher,27
+27,Australia vs New Zealand,New Zealand,Jimmy Neesham,7,Out,58,39,3,3,148.700,Jimmy Neesham,New Zealand,30,0.7692307692307693,28,0.717948717948718,Finisher,27
+27,Australia vs New Zealand,New Zealand,Mitchell Santner,8,Out,17,12,1,1,141.700,Mitchell Santner,New Zealand,10,0.8333333333333334,7,0.5833333333333334,Finisher,27
+27,Australia vs New Zealand,New Zealand,Matt Henry,9,Out,9,8,1,0,112.500,Matt Henry,New Zealand,4,0.5,5,0.625,Finisher,27
+27,Australia vs New Zealand,New Zealand,Trent Boult,10,Not Out,10,8,0,1,125.000,Trent Boult,New Zealand,6,0.75,4,0.5,Finisher,27
+27,Australia vs New Zealand,New Zealand,Lockie Ferguson,11,Not Out,0,1,0,0,0.000,Lockie Ferguson,New Zealand,0,0,0,0,Finisher,27
+28,Netherlands vs Bangladesh,Netherlands,Vikramjit Singh,1,Out,3,9,0,0,33.300,Vikramjit Singh,Netherlands,0,0,3,0.3333333333333333,Opener,28
+28,Netherlands vs Bangladesh,Netherlands,Max O'Dowd,2,Out,0,3,0,0,0.000,Max O'dowd,Netherlands,0,0,0,0,Opener,28
+28,Netherlands vs Bangladesh,Netherlands,Wesley Barresi,3,Out,41,41,8,0,100.000,Wesley Barresi,Netherlands,32,0.7804878048780488,9,0.21951219512195122,Middle,28
+28,Netherlands vs Bangladesh,Netherlands,Colin Ackermann,4,Out,15,33,1,0,45.500,Colin Ackermann,Netherlands,4,0.12121212121212122,11,0.3333333333333333,Middle,28
+28,Netherlands vs Bangladesh,Netherlands,Scott Edwards,5,Out,68,89,6,0,76.400,Scott Edwards,Netherlands,24,0.2696629213483146,44,0.4943820224719101,Middle,28
+28,Netherlands vs Bangladesh,Netherlands,Bas de Leede,6,Out,17,32,2,0,53.100,Bas De Leede,Netherlands,8,0.25,9,0.28125,Finisher,28
+28,Netherlands vs Bangladesh,Netherlands,Sybrand Engelbrecht,7,Out,35,61,3,0,57.400,Sybrand Engelbrecht,Netherlands,12,0.19672131147540983,23,0.3770491803278688,Finisher,28
+28,Netherlands vs Bangladesh,Netherlands,Logan van Beek,8,Not Out,23,16,2,1,143.800,Logan Van Beek,Netherlands,14,0.875,9,0.5625,Finisher,28
+28,Netherlands vs Bangladesh,Netherlands,Shariz Ahmad,9,Out,6,8,0,0,75.000,Shariz Ahmad,Netherlands,0,0,6,0.75,Finisher,28
+28,Netherlands vs Bangladesh,Netherlands,Aryan Dutt,10,Out,9,6,0,1,150.000,Aryan Dutt,Netherlands,6,1,3,0.5,Finisher,28
+28,Netherlands vs Bangladesh,Netherlands,Paul van Meekeren,11,Out,0,2,0,0,0.000,Paul Van Meekeren,Netherlands,0,0,0,0,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Litton Das,1,Out,3,12,0,0,25.000,Litton Das,Bangladesh,0,0,3,0.25,Opener,28
+28,Netherlands vs Bangladesh,Bangladesh,Tanzid Hasan,2,Out,15,16,3,0,93.800,Tanzid Hasan,Bangladesh,12,0.75,3,0.1875,Opener,28
+28,Netherlands vs Bangladesh,Bangladesh,Mehidy Hasan Miraz,3,Out,35,40,5,1,87.500,Mehidy Hasan Miraz,Bangladesh,26,0.65,9,0.225,Middle,28
+28,Netherlands vs Bangladesh,Bangladesh,Najmul Hossain Shanto,4,Out,9,18,2,0,50.000,Najmul Hossain Shanto,Bangladesh,8,0.4444444444444444,1,0.05555555555555555,Middle,28
+28,Netherlands vs Bangladesh,Bangladesh,Shakib Al Hasan,5,Out,5,14,0,0,35.700,Shakib Al Hasan,Bangladesh,0,0,5,0.35714285714285715,Middle,28
+28,Netherlands vs Bangladesh,Bangladesh,Mushfiqur Rahim,6,Out,1,5,0,0,20.000,Mushfiqur Rahim,Bangladesh,0,0,1,0.2,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Mahmudullah,7,Out,20,41,2,0,48.800,Mahmudullah,Bangladesh,8,0.1951219512195122,12,0.2926829268292683,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Mahedi Hasan,8,Out,17,38,1,0,44.700,Mahedi Hasan,Bangladesh,4,0.10526315789473684,13,0.34210526315789475,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Taskin Ahmed,9,Out,11,35,1,0,31.400,Taskin Ahmed,Bangladesh,4,0.11428571428571428,7,0.2,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Mustafizur Rahman,10,Out,20,35,2,1,57.100,Mustafizur Rahman,Bangladesh,14,0.4,6,0.17142857142857143,Finisher,28
+28,Netherlands vs Bangladesh,Bangladesh,Shoriful Islam,11,Not Out,0,0,0,0,---,Shoriful Islam,Bangladesh,0,,0,,Finisher,28
+29,India vs England,India,Rohit Sharma,1,Out,87,101,10,3,86.100,Rohit Sharma,India,58,0.5742574257425742,29,0.2871287128712871,Opener,29
+29,India vs England,India,Shubman Gill,2,Out,9,13,1,0,69.200,Shubman Gill,India,4,0.3076923076923077,5,0.38461538461538464,Opener,29
+29,India vs England,India,Virat Kohli,3,Out,0,9,0,0,0.000,Virat Kohli,India,0,0,0,0,Middle,29
+29,India vs England,India,Shreyas Iyer,4,Out,4,16,0,0,25.000,Shreyas Iyer,India,0,0,4,0.25,Middle,29
+29,India vs England,India,KL Rahul,5,Out,39,58,3,0,67.200,Kl Rahul,India,12,0.20689655172413793,27,0.46551724137931033,Middle,29
+29,India vs England,India,Suryakumar Yadav,6,Out,49,47,4,1,104.300,Suryakumar Yadav,India,22,0.46808510638297873,27,0.574468085106383,Finisher,29
+29,India vs England,India,Ravindra Jadeja,7,Out,8,13,0,0,61.500,Ravindra Jadeja,India,0,0,8,0.6153846153846154,Finisher,29
+29,India vs England,India,Mohammed Shami,8,Out,1,5,0,0,20.000,Mohammed Shami,India,0,0,1,0.2,Finisher,29
+29,India vs England,India,Jasprit Bumrah,9,Out,16,25,1,0,64.000,Jasprit Bumrah,India,4,0.16,12,0.48,Finisher,29
+29,India vs England,India,Kuldeep Yadav,10,Not Out,9,13,1,0,69.200,Kuldeep Yadav,India,4,0.3076923076923077,5,0.38461538461538464,Finisher,29
+29,India vs England,England,Jonny Bairstow,1,Out,14,23,2,0,60.900,Jonny Bairstow,England,8,0.34782608695652173,6,0.2608695652173913,Opener,29
+29,India vs England,England,Dawid Malan,2,Out,16,17,2,1,94.100,Dawid Malan,England,14,0.8235294117647058,2,0.11764705882352941,Opener,29
+29,India vs England,England,Joe Root,3,Out,0,1,0,0,0.000,Joe Root,England,0,0,0,0,Middle,29
+29,India vs England,England,Ben Stokes,4,Out,0,10,0,0,0.000,Ben Stokes,England,0,0,0,0,Middle,29
+29,India vs England,England,Jos Buttler,5,Out,10,23,1,0,43.500,Jos Buttler,England,4,0.17391304347826086,6,0.2608695652173913,Middle,29
+29,India vs England,England,Moeen Ali,6,Out,15,31,0,0,48.400,Moeen Ali,England,0,0,15,0.4838709677419355,Finisher,29
+29,India vs England,England,Liam Livingstone,7,Out,27,46,2,0,58.700,Liam Livingstone,England,8,0.17391304347826086,19,0.41304347826086957,Finisher,29
+29,India vs England,England,Chris Woakes,8,Out,10,20,1,0,50.000,Chris Woakes,England,4,0.2,6,0.3,Finisher,29
+29,India vs England,England,David Willey,9,Not Out,16,17,0,2,94.100,David Willey,England,12,0.7058823529411765,4,0.23529411764705882,Finisher,29
+29,India vs England,England,Adil Rashid,10,Out,13,20,2,0,65.000,Adil Rashid,England,8,0.4,5,0.25,Finisher,29
+29,India vs England,England,Mark Wood,11,Out,0,0,0,0,---,Mark Wood,England,0,,0,,Finisher,29
+30,Sri Lanka vs Afghanistan,Sri Lanka,Pathum Nissanka,1,Out,46,60,5,0,76.667,Pathum Nissanka,Sri Lanka,20,0.3333333333333333,26,0.43333333333333335,Opener,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Dimuth Karunaratne,2,Out,15,21,1,0,71.429,Dimuth Karunaratne,Sri Lanka,4,0.19047619047619047,11,0.5238095238095238,Opener,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Kusal Mendis,3,Out,39,50,3,0,78.000,Kusal Mendis,Sri Lanka,12,0.24,27,0.54,Middle,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Sadeera Samarawickrama,4,Out,36,40,3,0,90.000,Sadeera Samarawickrama,Sri Lanka,12,0.3,24,0.6,Middle,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Charith Asalanka,5,Out,22,28,2,0,78.571,Charith Asalanka,Sri Lanka,8,0.2857142857142857,14,0.5,Middle,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Dhananjaya de Silva,6,Out,14,26,1,0,53.846,Dhananjaya De Silva,Sri Lanka,4,0.15384615384615385,10,0.38461538461538464,Finisher,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Angelo Mathews,7,Out,23,26,1,1,88.462,Angelo Mathews,Sri Lanka,10,0.38461538461538464,13,0.5,Finisher,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Dushmantha Chameera,8,Out,1,4,0,0,25.000,Dushmantha Chameera,Sri Lanka,0,0,1,0.25,Finisher,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Maheesh Theekshana,9,Out,29,31,3,1,93.548,Maheesh Theekshana,Sri Lanka,18,0.5806451612903226,11,0.3548387096774194,Finisher,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Kasun Rajitha,10,Out,5,7,0,0,71.429,Kasun Rajitha,Sri Lanka,0,0,5,0.7142857142857143,Finisher,30
+30,Sri Lanka vs Afghanistan,Sri Lanka,Dilshan Madushanka,11,Not Out,0,4,0,0,0.000,Dilshan Madushanka,Sri Lanka,0,0,0,0,Finisher,30
+30,Sri Lanka vs Afghanistan,Afghanistan,Rahmanullah Gurbaz,1,Out,0,4,0,0,0.000,Rahmanullah Gurbaz,Afghanistan,0,0,0,0,Opener,30
+30,Sri Lanka vs Afghanistan,Afghanistan,Ibrahim Zadran,2,Out,39,57,4,1,68.421,Ibrahim Zadran,Afghanistan,22,0.38596491228070173,17,0.2982456140350877,Opener,30
+30,Sri Lanka vs Afghanistan,Afghanistan,Rahmat Shah,3,Out,62,74,7,0,83.784,Rahmat Shah,Afghanistan,28,0.3783783783783784,34,0.4594594594594595,Middle,30
+30,Sri Lanka vs Afghanistan,Afghanistan,Hashmatullah Shahidi,4,Not Out,58,74,2,1,78.378,Hashmatullah Shahidi,Afghanistan,14,0.1891891891891892,44,0.5945945945945946,Middle,30
+30,Sri Lanka vs Afghanistan,Afghanistan,Azmatullah Omarzai,5,Not Out,73,63,6,3,115.873,Azmatullah Omarzai,Afghanistan,42,0.6666666666666666,31,0.49206349206349204,Middle,30
+31,Bangladesh vs Pakistan,Bangladesh,Tanzid Hasan,1,Out,0,5,0,0,0.000,Tanzid Hasan,Bangladesh,0,0,0,0,Opener,31
+31,Bangladesh vs Pakistan,Bangladesh,Litton Das,2,Out,45,64,6,0,70.313,Litton Das,Bangladesh,24,0.375,21,0.328125,Opener,31
+31,Bangladesh vs Pakistan,Bangladesh,Najmul Hossain Shanto,3,Out,4,3,1,0,133.333,Najmul Hossain Shanto,Bangladesh,4,1.3333333333333333,0,0,Middle,31
+31,Bangladesh vs Pakistan,Bangladesh,Mushfiqur Rahim,4,Out,5,8,1,0,62.500,Mushfiqur Rahim,Bangladesh,4,0.5,1,0.125,Middle,31
+31,Bangladesh vs Pakistan,Bangladesh,Mahmudullah,5,Out,56,70,6,1,80.000,Mahmudullah,Bangladesh,30,0.42857142857142855,26,0.37142857142857144,Middle,31
+31,Bangladesh vs Pakistan,Bangladesh,Shakib Al Hasan,6,Out,43,64,4,0,67.188,Shakib Al Hasan,Bangladesh,16,0.25,27,0.421875,Finisher,31
+31,Bangladesh vs Pakistan,Bangladesh,Towhid Hridoy,7,Out,7,3,0,1,233.333,Towhid Hridoy,Bangladesh,6,2,1,0.3333333333333333,Finisher,31
+31,Bangladesh vs Pakistan,Bangladesh,Mehidy Hasan Miraz,8,Out,25,30,1,1,83.333,Mehidy Hasan Miraz,Bangladesh,10,0.3333333333333333,15,0.5,Finisher,31
+31,Bangladesh vs Pakistan,Bangladesh,Taskin Ahmed,9,Out,6,13,0,0,46.154,Taskin Ahmed,Bangladesh,0,0,6,0.46153846153846156,Finisher,31
+31,Bangladesh vs Pakistan,Bangladesh,Mustafizur Rahman,10,Out,3,7,0,0,42.857,Mustafizur Rahman,Bangladesh,0,0,3,0.42857142857142855,Finisher,31
+31,Bangladesh vs Pakistan,Bangladesh,Shoriful Islam,11,Not Out,1,4,0,0,25.000,Shoriful Islam,Bangladesh,0,0,1,0.25,Finisher,31
+31,Bangladesh vs Pakistan,Pakistan,Abdullah Shafique,1,Out,68,69,9,2,98.551,Abdullah Shafique,Pakistan,48,0.6956521739130435,20,0.2898550724637681,Opener,31
+31,Bangladesh vs Pakistan,Pakistan,Fakhar Zaman,2,Out,81,74,3,7,109.459,Fakhar Zaman,Pakistan,54,0.7297297297297297,27,0.36486486486486486,Opener,31
+31,Bangladesh vs Pakistan,Pakistan,Babar Azam,3,Out,9,16,1,0,56.250,Babar Azam,Pakistan,4,0.25,5,0.3125,Middle,31
+31,Bangladesh vs Pakistan,Pakistan,Mohammad Rizwan,4,Not Out,26,21,4,0,123.810,Mohammad Rizwan,Pakistan,16,0.7619047619047619,10,0.47619047619047616,Middle,31
+31,Bangladesh vs Pakistan,Pakistan,Iftikhar Ahmed,5,Not Out,17,15,2,0,113.333,Iftikhar Ahmed,Pakistan,8,0.5333333333333333,9,0.6,Middle,31
+32,South Africa vs New Zealand,South Africa,Quinton de Kock,1,Out,114,116,10,3,98.276,Quinton De Kock,South Africa,58,0.5,56,0.4827586206896552,Opener,32
+32,South Africa vs New Zealand,South Africa,Temba Bavuma,2,Out,24,28,4,1,85.714,Temba Bavuma,South Africa,22,0.7857142857142857,2,0.07142857142857142,Opener,32
+32,South Africa vs New Zealand,South Africa,Rassie van der Dussen,3,Out,133,118,9,5,112.712,Rassie Van Der Dussen,South Africa,66,0.559322033898305,67,0.5677966101694916,Middle,32
+32,South Africa vs New Zealand,South Africa,David Miller,4,Out,53,30,2,4,176.667,David Miller,South Africa,32,1.0666666666666667,21,0.7,Middle,32
+32,South Africa vs New Zealand,South Africa,Heinrich Klaasen,5,Out,15,7,1,1,214.286,Heinrich Klaasen,South Africa,10,1.4285714285714286,5,0.7142857142857143,Middle,32
+32,South Africa vs New Zealand,South Africa,Aiden Markram,6,Out,6,1,0,1,600.000,Aiden Markram,South Africa,6,6,0,0,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Devon Conway,1,Out,2,6,0,0,33.333,Devon Conway,New Zealand,0,0,2,0.3333333333333333,Opener,32
+32,South Africa vs New Zealand,New Zealand,Will Young,2,Out,33,37,5,0,89.189,Will Young,New Zealand,20,0.5405405405405406,13,0.35135135135135137,Opener,32
+32,South Africa vs New Zealand,New Zealand,Rachin Ravindra,3,Out,9,16,1,0,56.250,Rachin Ravindra,New Zealand,4,0.25,5,0.3125,Middle,32
+32,South Africa vs New Zealand,New Zealand,Daryl Mitchell,4,Out,24,30,4,0,80.000,Daryl Mitchell,New Zealand,16,0.5333333333333333,8,0.26666666666666666,Middle,32
+32,South Africa vs New Zealand,New Zealand,Tom Latham,5,Out,4,15,0,0,26.667,Tom Latham,New Zealand,0,0,4,0.26666666666666666,Middle,32
+32,South Africa vs New Zealand,New Zealand,Glenn Phillips,6,Out,60,50,4,4,120.000,Glenn Phillips,New Zealand,40,0.8,20,0.4,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Mitchell Santner,7,Out,7,18,1,0,38.889,Mitchell Santner,New Zealand,4,0.2222222222222222,3,0.16666666666666666,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Tim Southee,8,Out,7,11,1,0,63.636,Tim Southee,New Zealand,4,0.36363636363636365,3,0.2727272727272727,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Jimmy Neesham,9,Out,0,8,0,0,0.000,Jimmy Neesham,New Zealand,0,0,0,0,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Trent Boult,10,Out,9,14,1,0,64.286,Trent Boult,New Zealand,4,0.2857142857142857,5,0.35714285714285715,Finisher,32
+32,South Africa vs New Zealand,New Zealand,Matt Henry,11,Not Out,0,9,0,0,0.000,Matt Henry,New Zealand,0,0,0,0,Finisher,32
+33,India vs Sri Lanka,India,Rohit Sharma,1,Out,4,2,1,0,200.000,Rohit Sharma,India,4,2,0,0,Opener,33
+33,India vs Sri Lanka,India,Shubman Gill,2,Out,92,92,11,2,100.000,Shubman Gill,India,56,0.6086956521739131,36,0.391304347826087,Opener,33
+33,India vs Sri Lanka,India,Virat Kohli,3,Out,88,94,11,0,93.600,Virat Kohli,India,44,0.46808510638297873,44,0.46808510638297873,Middle,33
+33,India vs Sri Lanka,India,Shreyas Iyer,4,Out,82,56,3,6,146.400,Shreyas Iyer,India,48,0.8571428571428571,34,0.6071428571428571,Middle,33
+33,India vs Sri Lanka,India,KL Rahul,5,Out,21,19,2,0,110.500,Kl Rahul,India,8,0.42105263157894735,13,0.6842105263157895,Middle,33
+33,India vs Sri Lanka,India,Suryakumar Yadav,6,Out,12,9,2,0,133.300,Suryakumar Yadav,India,8,0.8888888888888888,4,0.4444444444444444,Finisher,33
+33,India vs Sri Lanka,India,Ravindra Jadeja,7,Out,35,24,1,1,145.800,Ravindra Jadeja,India,10,0.4166666666666667,25,1.0416666666666667,Finisher,33
+33,India vs Sri Lanka,India,Mohammed Shami,8,Out,2,4,0,0,50.000,Mohammed Shami,India,0,0,2,0.5,Finisher,33
+33,India vs Sri Lanka,India,Jasprit Bumrah,9,Not Out,1,1,0,0,100.000,Jasprit Bumrah,India,0,0,1,1,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Pathum Nissanka,1,Out,0,1,0,0,0.000,Pathum Nissanka,Sri Lanka,0,0,0,0,Opener,33
+33,India vs Sri Lanka,Sri Lanka,Dimuth Karunaratne,2,Out,0,1,0,0,0.000,Dimuth Karunaratne,Sri Lanka,0,0,0,0,Opener,33
+33,India vs Sri Lanka,Sri Lanka,Kusal Mendis,3,Out,1,10,0,0,10.000,Kusal Mendis,Sri Lanka,0,0,1,0.1,Middle,33
+33,India vs Sri Lanka,Sri Lanka,Sadeera Samarawickrama,4,Out,0,4,0,0,0.000,Sadeera Samarawickrama,Sri Lanka,0,0,0,0,Middle,33
+33,India vs Sri Lanka,Sri Lanka,Charith Asalanka,5,Out,1,24,0,0,4.200,Charith Asalanka,Sri Lanka,0,0,1,0.041666666666666664,Middle,33
+33,India vs Sri Lanka,Sri Lanka,Angelo Mathews,6,Out,12,25,1,0,48.000,Angelo Mathews,Sri Lanka,4,0.16,8,0.32,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Dushan Hemantha,7,Out,0,1,0,0,0.000,Dushan Hemantha,Sri Lanka,0,0,0,0,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Dushmantha Chameera,8,Out,0,6,0,0,0.000,Dushmantha Chameera,Sri Lanka,0,0,0,0,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Maheesh Theekshana,9,Not Out,12,23,2,0,52.200,Maheesh Theekshana,Sri Lanka,8,0.34782608695652173,4,0.17391304347826086,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Kasun Rajitha,10,Out,14,17,2,0,82.400,Kasun Rajitha,Sri Lanka,8,0.47058823529411764,6,0.35294117647058826,Finisher,33
+33,India vs Sri Lanka,Sri Lanka,Dilshan Madushanka,11,Out,5,6,1,0,83.300,Dilshan Madushanka,Sri Lanka,4,0.6666666666666666,1,0.16666666666666666,Finisher,33
+34,Netherlands vs Afghanistan,Netherlands,Wesley Barresi,1,Out,1,4,0,0,25.000,Wesley Barresi,Netherlands,0,0,1,0.25,Opener,34
+34,Netherlands vs Afghanistan,Netherlands,Max O'Dowd,2,Out,42,40,9,0,105.000,Max O'dowd,Netherlands,36,0.9,6,0.15,Opener,34
+34,Netherlands vs Afghanistan,Netherlands,Colin Ackermann,3,Out,29,35,4,0,82.857,Colin Ackermann,Netherlands,16,0.45714285714285713,13,0.37142857142857144,Middle,34
+34,Netherlands vs Afghanistan,Netherlands,Sybrand Engelbrecht,4,Out,58,86,6,0,67.442,Sybrand Engelbrecht,Netherlands,24,0.27906976744186046,34,0.3953488372093023,Middle,34
+34,Netherlands vs Afghanistan,Netherlands,Scott Edwards,5,Out,0,1,0,0,0.000,Scott Edwards,Netherlands,0,0,0,0,Middle,34
+34,Netherlands vs Afghanistan,Netherlands,Bas de Leede,6,Out,3,6,0,0,50.000,Bas De Leede,Netherlands,0,0,3,0.5,Finisher,34
+34,Netherlands vs Afghanistan,Netherlands,Saqib Zulfiqar,7,Out,3,15,0,0,20.000,Saqib Zulfiqar,Netherlands,0,0,3,0.2,Finisher,34
+34,Netherlands vs Afghanistan,Netherlands,Logan van Beek,8,Out,2,13,0,0,15.385,Logan Van Beek,Netherlands,0,0,2,0.15384615384615385,Finisher,34
+34,Netherlands vs Afghanistan,Netherlands,Roelof van der Merwe,9,Out,11,33,0,0,33.333,Roelof Van Der Merwe,Netherlands,0,0,11,0.3333333333333333,Finisher,34
+34,Netherlands vs Afghanistan,Netherlands,Aryan Dutt,10,Not Out,10,22,0,0,45.455,Aryan Dutt,Netherlands,0,0,10,0.45454545454545453,Finisher,34
+34,Netherlands vs Afghanistan,Netherlands,Paul van Meekeren,11,Out,4,24,0,0,16.667,Paul Van Meekeren,Netherlands,0,0,4,0.16666666666666666,Finisher,34
+34,Netherlands vs Afghanistan,Afghanistan,Rahmanullah Gurbaz,1,Out,10,11,2,0,90.909,Rahmanullah Gurbaz,Afghanistan,8,0.7272727272727273,2,0.18181818181818182,Opener,34
+34,Netherlands vs Afghanistan,Afghanistan,Ibrahim Zadran,2,Out,20,34,2,0,58.824,Ibrahim Zadran,Afghanistan,8,0.23529411764705882,12,0.35294117647058826,Opener,34
+34,Netherlands vs Afghanistan,Afghanistan,Rahmat Shah,3,Out,52,54,8,0,96.296,Rahmat Shah,Afghanistan,32,0.5925925925925926,20,0.37037037037037035,Middle,34
+34,Netherlands vs Afghanistan,Afghanistan,Hashmatullah Shahidi,4,Not Out,56,64,6,0,87.500,Hashmatullah Shahidi,Afghanistan,24,0.375,32,0.5,Middle,34
+34,Netherlands vs Afghanistan,Afghanistan,Azmatullah Omarzai,5,Not Out,31,28,3,0,110.714,Azmatullah Omarzai,Afghanistan,12,0.42857142857142855,19,0.6785714285714286,Middle,34
+35,New Zealand vs Pakistan,New Zealand,Devon Conway,1,Out,35,39,6,0,89.700,Devon Conway,New Zealand,24,0.6153846153846154,11,0.28205128205128205,Opener,35
+35,New Zealand vs Pakistan,New Zealand,Rachin Ravindra,2,Out,108,94,15,1,114.900,Rachin Ravindra,New Zealand,66,0.7021276595744681,42,0.44680851063829785,Opener,35
+35,New Zealand vs Pakistan,New Zealand,Kane Williamson,3,Out,95,79,10,2,120.300,Kane Williamson,New Zealand,52,0.6582278481012658,43,0.5443037974683544,Middle,35
+35,New Zealand vs Pakistan,New Zealand,Daryl Mitchell,4,Out,29,18,4,1,161.100,Daryl Mitchell,New Zealand,22,1.2222222222222223,7,0.3888888888888889,Middle,35
+35,New Zealand vs Pakistan,New Zealand,Mark Chapman,5,Out,39,27,7,0,144.400,Mark Chapman,New Zealand,28,1.037037037037037,11,0.4074074074074074,Middle,35
+35,New Zealand vs Pakistan,New Zealand,Glenn Phillips,6,Out,41,25,4,2,164.000,Glenn Phillips,New Zealand,28,1.12,13,0.52,Finisher,35
+35,New Zealand vs Pakistan,New Zealand,Mitchell Santner,7,Not Out,26,17,0,2,152.900,Mitchell Santner,New Zealand,12,0.7058823529411765,14,0.8235294117647058,Finisher,35
+35,New Zealand vs Pakistan,New Zealand,Tom Latham,8,Not Out,2,2,0,0,100.000,Tom Latham,New Zealand,0,0,2,1,Finisher,35
+35,New Zealand vs Pakistan,Pakistan,Abdullah Shafique,1,Out,4,9,1,0,44.400,Abdullah Shafique,Pakistan,4,0.4444444444444444,0,0,Opener,35
+35,New Zealand vs Pakistan,Pakistan,Fakhar Zaman,2,Not Out,126,81,8,11,155.600,Fakhar Zaman,Pakistan,98,1.2098765432098766,28,0.345679012345679,Opener,35
+35,New Zealand vs Pakistan,Pakistan,Babar Azam,3,Not Out,66,63,6,2,104.800,Babar Azam,Pakistan,36,0.5714285714285714,30,0.47619047619047616,Middle,35
+36,Australia vs England,Australia,Travis Head,1,Out,11,10,1,0,110.000,Travis Head,Australia,4,0.4,7,0.7,Opener,36
+36,Australia vs England,Australia,David Warner,2,Out,15,16,1,1,93.750,David Warner,Australia,10,0.625,5,0.3125,Opener,36
+36,Australia vs England,Australia,Steve Smith,3,Out,44,52,3,0,84.615,Steve Smith,Australia,12,0.23076923076923078,32,0.6153846153846154,Middle,36
+36,Australia vs England,Australia,Marnus Labuschagne,4,Out,71,83,7,0,85.542,Marnus Labuschagne,Australia,28,0.3373493975903614,43,0.5180722891566265,Middle,36
+36,Australia vs England,Australia,Josh Inglis,5,Out,3,6,0,0,50.000,Josh Inglis,Australia,0,0,3,0.5,Middle,36
+36,Australia vs England,Australia,Cameron Green,6,Out,47,52,5,0,90.385,Cameron Green,Australia,20,0.38461538461538464,27,0.5192307692307693,Finisher,36
+36,Australia vs England,Australia,Marcus Stoinis,7,Out,35,32,3,2,109.375,Marcus Stoinis,Australia,24,0.75,11,0.34375,Finisher,36
+36,Australia vs England,Australia,Pat Cummins,8,Out,10,13,1,0,76.923,Pat Cummins,Australia,4,0.3076923076923077,6,0.46153846153846156,Finisher,36
+36,Australia vs England,Australia,Mitchell Starc,9,Out,10,13,0,0,76.923,Mitchell Starc,Australia,0,0,10,0.7692307692307693,Finisher,36
+36,Australia vs England,Australia,Adam Zampa,10,Out,29,19,4,0,152.632,Adam Zampa,Australia,16,0.8421052631578947,13,0.6842105263157895,Finisher,36
+36,Australia vs England,Australia,Josh Hazlewood,11,Not Out,1,1,0,0,100.000,Josh Hazlewood,Australia,0,0,1,1,Finisher,36
+36,Australia vs England,England,Jonny Bairstow,1,Out,0,1,0,0,0.000,Jonny Bairstow,England,0,0,0,0,Opener,36
+36,Australia vs England,England,Dawid Malan,2,Out,50,64,4,1,78.125,Dawid Malan,England,22,0.34375,28,0.4375,Opener,36
+36,Australia vs England,England,Joe Root,3,Out,13,17,2,0,76.471,Joe Root,England,8,0.47058823529411764,5,0.29411764705882354,Middle,36
+36,Australia vs England,England,Ben Stokes,4,Out,64,90,2,3,71.111,Ben Stokes,England,26,0.28888888888888886,38,0.4222222222222222,Middle,36
+36,Australia vs England,England,Jos Buttler,5,Out,1,7,0,0,14.286,Jos Buttler,England,0,0,1,0.14285714285714285,Middle,36
+36,Australia vs England,England,Moeen Ali,6,Out,42,43,6,0,97.674,Moeen Ali,England,24,0.5581395348837209,18,0.4186046511627907,Finisher,36
+36,Australia vs England,England,Liam Livingstone,7,Out,2,5,0,0,40.000,Liam Livingstone,England,0,0,2,0.4,Finisher,36
+36,Australia vs England,England,Chris Woakes,8,Out,32,33,4,1,96.970,Chris Woakes,England,22,0.6666666666666666,10,0.30303030303030304,Finisher,36
+36,Australia vs England,England,David Willey,9,Out,15,14,3,0,107.143,David Willey,England,12,0.8571428571428571,3,0.21428571428571427,Finisher,36
+36,Australia vs England,England,Adil Rashid,10,Out,20,15,1,1,133.333,Adil Rashid,England,10,0.6666666666666666,10,0.6666666666666666,Finisher,36
+36,Australia vs England,England,Mark Wood,11,Not Out,0,0,0,0,---,Mark Wood,England,0,,0,,Finisher,36
+37,India vs South Africa,India,Rohit Sharma,1,Out,40,24,6,2,166.700,Rohit Sharma,India,36,1.5,4,0.16666666666666666,Opener,37
+37,India vs South Africa,India,Shubman Gill,2,Out,23,24,4,1,95.800,Shubman Gill,India,22,0.9166666666666666,1,0.041666666666666664,Opener,37
+37,India vs South Africa,India,Virat Kohli,3,Not Out,101,121,10,0,83.500,Virat Kohli,India,40,0.3305785123966942,61,0.5041322314049587,Middle,37
+37,India vs South Africa,India,Shreyas Iyer,4,Out,77,87,7,2,88.500,Shreyas Iyer,India,40,0.45977011494252873,37,0.42528735632183906,Middle,37
+37,India vs South Africa,India,KL Rahul,5,Out,8,17,0,0,47.100,Kl Rahul,India,0,0,8,0.47058823529411764,Middle,37
+37,India vs South Africa,India,Suryakumar Yadav,6,Out,22,14,5,0,157.100,Suryakumar Yadav,India,20,1.4285714285714286,2,0.14285714285714285,Finisher,37
+37,India vs South Africa,India,Ravindra Jadeja,7,Not Out,29,15,3,1,193.300,Ravindra Jadeja,India,18,1.2,11,0.7333333333333333,Finisher,37
+37,India vs South Africa,South Africa,Quinton de Kock,1,Out,5,10,1,0,50.000,Quinton De Kock,South Africa,4,0.4,1,0.1,Opener,37
+37,India vs South Africa,South Africa,Temba Bavuma,2,Out,11,19,1,0,57.900,Temba Bavuma,South Africa,4,0.21052631578947367,7,0.3684210526315789,Opener,37
+37,India vs South Africa,South Africa,Rassie van der Dussen,3,Out,13,32,1,0,40.600,Rassie Van Der Dussen,South Africa,4,0.125,9,0.28125,Middle,37
+37,India vs South Africa,South Africa,Aiden Markram,4,Out,9,6,2,0,150.000,Aiden Markram,South Africa,8,1.3333333333333333,1,0.16666666666666666,Middle,37
+37,India vs South Africa,South Africa,Heinrich Klaasen,5,Out,1,11,0,0,9.100,Heinrich Klaasen,South Africa,0,0,1,0.09090909090909091,Middle,37
+37,India vs South Africa,South Africa,David Miller,6,Out,11,11,2,0,100.000,David Miller,South Africa,8,0.7272727272727273,3,0.2727272727272727,Finisher,37
+37,India vs South Africa,South Africa,Marco Jansen,7,Out,14,30,1,0,46.700,Marco Jansen,South Africa,4,0.13333333333333333,10,0.3333333333333333,Finisher,37
+37,India vs South Africa,South Africa,Keshav Maharaj,8,Out,7,11,1,0,63.600,Keshav Maharaj,South Africa,4,0.36363636363636365,3,0.2727272727272727,Finisher,37
+37,India vs South Africa,South Africa,Kagiso Rabada,9,Out,6,26,0,0,23.100,Kagiso Rabada,South Africa,0,0,6,0.23076923076923078,Finisher,37
+37,India vs South Africa,South Africa,Lungi Ngidi,10,Out,0,3,0,0,0.000,Lungi Ngidi,South Africa,0,0,0,0,Finisher,37
+37,India vs South Africa,South Africa,Tabraiz Shamsi,11,Not Out,4,4,1,0,100.000,Tabraiz Shamsi,South Africa,4,1,0,0,Finisher,37
+38,Sri Lanka vs Bangladesh,Sri Lanka,Pathum Nissanka,1,Out,41,36,8,0,113.900,Pathum Nissanka,Sri Lanka,32,0.8888888888888888,9,0.25,Opener,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Kusal Janith Perera,2,Out,4,5,1,0,80.000,Kusal Janith Perera,Sri Lanka,4,0.8,0,0,Opener,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Kusal Mendis,3,Out,19,30,1,1,63.300,Kusal Mendis,Sri Lanka,10,0.3333333333333333,9,0.3,Middle,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Sadeera Samarawickrama,4,Out,41,42,4,0,97.600,Sadeera Samarawickrama,Sri Lanka,16,0.38095238095238093,25,0.5952380952380952,Middle,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Charith Asalanka,5,Out,108,105,6,5,102.900,Charith Asalanka,Sri Lanka,54,0.5142857142857142,54,0.5142857142857142,Middle,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Dhananjaya de Silva,7,Out,34,36,4,1,94.400,Dhananjaya De Silva,Sri Lanka,22,0.6111111111111112,12,0.3333333333333333,Finisher,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Maheesh Theekshana,8,Out,21,31,3,0,67.700,Maheesh Theekshana,Sri Lanka,12,0.3870967741935484,9,0.2903225806451613,Finisher,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Dushmantha Chameera,9,Out,4,9,0,0,44.400,Dushmantha Chameera,Sri Lanka,0,0,4,0.4444444444444444,Finisher,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Kasun Rajitha,10,Out,0,2,0,0,0.000,Kasun Rajitha,Sri Lanka,0,0,0,0,Finisher,38
+38,Sri Lanka vs Bangladesh,Sri Lanka,Dilshan Madushanka,11,Not Out,0,1,0,0,0.000,Dilshan Madushanka,Sri Lanka,0,0,0,0,Finisher,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Tanzid Hasan,1,Out,9,5,2,0,180.000,Tanzid Hasan,Bangladesh,8,1.6,1,0.2,Opener,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Litton Das,2,Out,23,22,2,2,104.545,Litton Das,Bangladesh,20,0.9090909090909091,3,0.13636363636363635,Opener,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Najmul Hossain Shanto,3,Out,90,101,12,0,89.109,Najmul Hossain Shanto,Bangladesh,48,0.4752475247524752,42,0.4158415841584158,Middle,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Shakib Al Hasan,4,Out,82,65,12,2,126.154,Shakib Al Hasan,Bangladesh,60,0.9230769230769231,22,0.3384615384615385,Middle,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Mahmudullah,5,Out,22,23,3,1,95.652,Mahmudullah,Bangladesh,18,0.782608695652174,4,0.17391304347826086,Middle,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Mushfiqur Rahim,6,Out,10,13,1,0,76.923,Mushfiqur Rahim,Bangladesh,4,0.3076923076923077,6,0.46153846153846156,Finisher,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Towhid Hridoy,7,Not Out,15,7,0,2,214.286,Towhid Hridoy,Bangladesh,12,1.7142857142857142,3,0.42857142857142855,Finisher,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Mehidy Hasan Miraz,8,Out,3,5,0,0,60.000,Mehidy Hasan Miraz,Bangladesh,0,0,3,0.6,Finisher,38
+38,Sri Lanka vs Bangladesh,Bangladesh,Tanzim Hasan,9,Not Out,5,6,1,0,83.333,Tanzim Hasan,Bangladesh,4,0.6666666666666666,1,0.16666666666666666,Finisher,38
+39,Afghanistan vs Australia,Afghanistan,Rahmanullah Gurbaz,1,Out,21,25,2,0,84.000,Rahmanullah Gurbaz,Afghanistan,8,0.32,13,0.52,Opener,39
+39,Afghanistan vs Australia,Afghanistan,Ibrahim Zadran,2,Not Out,129,143,8,3,90.200,Ibrahim Zadran,Afghanistan,50,0.34965034965034963,79,0.5524475524475524,Opener,39
+39,Afghanistan vs Australia,Afghanistan,Rahmat Shah,3,Out,30,44,1,0,68.200,Rahmat Shah,Afghanistan,4,0.09090909090909091,26,0.5909090909090909,Middle,39
+39,Afghanistan vs Australia,Afghanistan,Hashmatullah Shahidi,4,Out,26,43,2,0,60.500,Hashmatullah Shahidi,Afghanistan,8,0.18604651162790697,18,0.4186046511627907,Middle,39
+39,Afghanistan vs Australia,Afghanistan,Azmatullah Omarzai,5,Out,22,18,1,2,122.200,Azmatullah Omarzai,Afghanistan,16,0.8888888888888888,6,0.3333333333333333,Middle,39
+39,Afghanistan vs Australia,Afghanistan,Mohammad Nabi,6,Out,12,10,0,1,120.000,Mohammad Nabi,Afghanistan,6,0.6,6,0.6,Finisher,39
+39,Afghanistan vs Australia,Afghanistan,Rashid Khan,7,Not Out,35,18,2,3,194.400,Rashid Khan,Afghanistan,26,1.4444444444444444,9,0.5,Finisher,39
+39,Afghanistan vs Australia,Australia,David Warner,1,Out,18,29,3,0,62.100,David Warner,Australia,12,0.41379310344827586,6,0.20689655172413793,Opener,39
+39,Afghanistan vs Australia,Australia,Travis Head,2,Out,0,2,0,0,0.000,Travis Head,Australia,0,0,0,0,Opener,39
+39,Afghanistan vs Australia,Australia,Mitchell Marsh,3,Out,24,11,2,2,218.200,Mitchell Marsh,Australia,20,1.8181818181818181,4,0.36363636363636365,Middle,39
+39,Afghanistan vs Australia,Australia,Marnus Labuschagne,4,Out,14,28,2,0,50.000,Marnus Labuschagne,Australia,8,0.2857142857142857,6,0.21428571428571427,Middle,39
+39,Afghanistan vs Australia,Australia,Josh Inglis,5,Out,0,1,0,0,0.000,Josh Inglis,Australia,0,0,0,0,Middle,39
+39,Afghanistan vs Australia,Australia,Glenn Maxwell,6,Not Out,201,128,21,10,157.000,Glenn Maxwell,Australia,144,1.125,57,0.4453125,Finisher,39
+39,Afghanistan vs Australia,Australia,Marcus Stoinis,7,Out,6,7,1,0,85.700,Marcus Stoinis,Australia,4,0.5714285714285714,2,0.2857142857142857,Finisher,39
+39,Afghanistan vs Australia,Australia,Mitchell Starc,8,Out,3,7,0,0,42.900,Mitchell Starc,Australia,0,0,3,0.42857142857142855,Finisher,39
+39,Afghanistan vs Australia,Australia,Pat Cummins,9,Not Out,12,68,1,0,17.600,Pat Cummins,Australia,4,0.058823529411764705,8,0.11764705882352941,Finisher,39
+40,England vs Netherlands,England,Jonny Bairstow,1,Out,15,17,2,0,88.235,Jonny Bairstow,England,8,0.47058823529411764,7,0.4117647058823529,Opener,40
+40,England vs Netherlands,England,Dawid Malan,2,Out,87,74,10,2,117.568,Dawid Malan,England,52,0.7027027027027027,35,0.47297297297297297,Opener,40
+40,England vs Netherlands,England,Joe Root,3,Out,28,35,1,0,80.000,Joe Root,England,4,0.11428571428571428,24,0.6857142857142857,Middle,40
+40,England vs Netherlands,England,Ben Stokes,4,Out,108,84,6,6,128.571,Ben Stokes,England,60,0.7142857142857143,48,0.5714285714285714,Middle,40
+40,England vs Netherlands,England,Harry Brook,5,Out,11,16,2,0,68.750,Harry Brook,England,8,0.5,3,0.1875,Middle,40
+40,England vs Netherlands,England,Jos Buttler,6,Out,5,11,0,0,45.455,Jos Buttler,England,0,0,5,0.45454545454545453,Finisher,40
+40,England vs Netherlands,England,Moeen Ali,7,Out,4,15,0,0,26.667,Moeen Ali,England,0,0,4,0.26666666666666666,Finisher,40
+40,England vs Netherlands,England,Chris Woakes,8,Out,51,45,5,1,113.333,Chris Woakes,England,26,0.5777777777777777,25,0.5555555555555556,Finisher,40
+40,England vs Netherlands,England,David Willey,9,Out,6,2,0,1,300.000,David Willey,England,6,3,0,0,Finisher,40
+40,England vs Netherlands,England,Gus Atkinson,10,Not Out,2,1,0,0,200.000,Gus Atkinson,England,0,0,2,2,Finisher,40
+40,England vs Netherlands,England,Adil Rashid,11,Not Out,1,1,0,0,100.000,Adil Rashid,England,0,0,1,1,Finisher,40
+40,England vs Netherlands,Netherlands,Wesley Barresi,1,Out,37,62,3,1,59.677,Wesley Barresi,Netherlands,18,0.2903225806451613,19,0.3064516129032258,Opener,40
+40,England vs Netherlands,Netherlands,Max O'Dowd,2,Out,5,11,1,0,45.455,Max O'dowd,Netherlands,4,0.36363636363636365,1,0.09090909090909091,Opener,40
+40,England vs Netherlands,Netherlands,Colin Ackermann,3,Out,0,2,0,0,0.000,Colin Ackermann,Netherlands,0,0,0,0,Middle,40
+40,England vs Netherlands,Netherlands,Sybrand Engelbrecht,4,Out,33,49,3,1,67.347,Sybrand Engelbrecht,Netherlands,18,0.3673469387755102,15,0.30612244897959184,Middle,40
+40,England vs Netherlands,Netherlands,Scott Edwards,5,Out,38,42,3,1,90.476,Scott Edwards,Netherlands,18,0.42857142857142855,20,0.47619047619047616,Middle,40
+40,England vs Netherlands,Netherlands,Bas de Leede,6,Out,10,12,2,0,83.333,Bas De Leede,Netherlands,8,0.6666666666666666,2,0.16666666666666666,Finisher,40
+40,England vs Netherlands,Netherlands,Teja Nidamanuru,7,Not Out,41,34,2,3,120.588,Teja Nidamanuru,Netherlands,26,0.7647058823529411,15,0.4411764705882353,Finisher,40
+40,England vs Netherlands,Netherlands,Logan van Beek,8,Out,2,2,0,0,100.000,Logan Van Beek,Netherlands,0,0,2,1,Finisher,40
+40,England vs Netherlands,Netherlands,Roelof van der Merwe,9,Out,0,4,0,0,0.000,Roelof Van Der Merwe,Netherlands,0,0,0,0,Finisher,40
+40,England vs Netherlands,Netherlands,Aryan Dutt,10,Out,1,3,0,0,33.333,Aryan Dutt,Netherlands,0,0,1,0.3333333333333333,Finisher,40
+40,England vs Netherlands,Netherlands,Paul van Meekeren,11,Out,4,3,1,0,133.333,Paul Van Meekeren,Netherlands,4,1.3333333333333333,0,0,Finisher,40
+41,Sri Lanka vs New Zealand,Sri Lanka,Pathum Nissanka,1,Out,2,8,0,0,25.000,Pathum Nissanka,Sri Lanka,0,0,2,0.25,Opener,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Kusal Janith Perera,2,Out,51,28,9,2,182.143,Kusal Janith Perera,Sri Lanka,48,1.7142857142857142,3,0.10714285714285714,Opener,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Kusal Mendis,3,Out,6,7,1,0,85.714,Kusal Mendis,Sri Lanka,4,0.5714285714285714,2,0.2857142857142857,Middle,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Sadeera Samarawickrama,4,Out,1,2,0,0,50.000,Sadeera Samarawickrama,Sri Lanka,0,0,1,0.5,Middle,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Charith Asalanka,5,Out,8,8,1,0,100.000,Charith Asalanka,Sri Lanka,4,0.5,4,0.5,Middle,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Angelo Mathews,6,Out,16,27,2,0,59.259,Angelo Mathews,Sri Lanka,8,0.2962962962962963,8,0.2962962962962963,Finisher,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Dhananjaya de Silva,7,Out,19,24,2,1,79.167,Dhananjaya De Silva,Sri Lanka,14,0.5833333333333334,5,0.20833333333333334,Finisher,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Chamika Karunaratne,8,Out,6,17,1,0,35.294,Chamika Karunaratne,Sri Lanka,4,0.23529411764705882,2,0.11764705882352941,Finisher,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Maheesh Theekshana,9,Not Out,38,91,3,0,41.758,Maheesh Theekshana,Sri Lanka,12,0.13186813186813187,26,0.2857142857142857,Finisher,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Dushmantha Chameera,10,Out,1,20,0,0,5.000,Dushmantha Chameera,Sri Lanka,0,0,1,0.05,Finisher,41
+41,Sri Lanka vs New Zealand,Sri Lanka,Dilshan Madushanka,11,Out,19,48,2,0,39.583,Dilshan Madushanka,Sri Lanka,8,0.16666666666666666,11,0.22916666666666666,Finisher,41
+41,Sri Lanka vs New Zealand,New Zealand,Devon Conway,1,Out,45,42,9,0,107.143,Devon Conway,New Zealand,36,0.8571428571428571,9,0.21428571428571427,Opener,41
+41,Sri Lanka vs New Zealand,New Zealand,Rachin Ravindra,2,Out,42,34,3,3,123.529,Rachin Ravindra,New Zealand,30,0.8823529411764706,12,0.35294117647058826,Opener,41
+41,Sri Lanka vs New Zealand,New Zealand,Kane Williamson,3,Out,14,15,2,0,93.333,Kane Williamson,New Zealand,8,0.5333333333333333,6,0.4,Middle,41
+41,Sri Lanka vs New Zealand,New Zealand,Daryl Mitchell,4,Out,43,31,5,2,138.710,Daryl Mitchell,New Zealand,32,1.032258064516129,11,0.3548387096774194,Middle,41
+41,Sri Lanka vs New Zealand,New Zealand,Mark Chapman,5,Out,7,6,1,0,116.667,Mark Chapman,New Zealand,4,0.6666666666666666,3,0.5,Middle,41
+41,Sri Lanka vs New Zealand,New Zealand,Glenn Phillips,6,Not Out,17,10,3,0,170.000,Glenn Phillips,New Zealand,12,1.2,5,0.5,Finisher,41
+41,Sri Lanka vs New Zealand,New Zealand,Tom Latham,7,Not Out,2,2,0,0,100.000,Tom Latham,New Zealand,0,0,2,1,Finisher,41
+42,Afghanistan vs South Africa,Afghanistan,Rahmanullah Gurbaz,1,Out,25,22,3,1,113.636,Rahmanullah Gurbaz,Afghanistan,18,0.8181818181818182,7,0.3181818181818182,Opener,42
+42,Afghanistan vs South Africa,Afghanistan,Ibrahim Zadran,2,Out,15,30,3,0,50.000,Ibrahim Zadran,Afghanistan,12,0.4,3,0.1,Opener,42
+42,Afghanistan vs South Africa,Afghanistan,Rahmat Shah,3,Out,26,46,2,0,56.522,Rahmat Shah,Afghanistan,8,0.17391304347826086,18,0.391304347826087,Middle,42
+42,Afghanistan vs South Africa,Afghanistan,Hashmatullah Shahidi,4,Out,2,7,0,0,28.571,Hashmatullah Shahidi,Afghanistan,0,0,2,0.2857142857142857,Middle,42
+42,Afghanistan vs South Africa,Afghanistan,Azmatullah Omarzai,5,Not Out,97,107,7,3,90.654,Azmatullah Omarzai,Afghanistan,46,0.42990654205607476,51,0.4766355140186916,Middle,42
+42,Afghanistan vs South Africa,Afghanistan,Ikram Alikhil,6,Out,12,14,1,1,85.714,Ikram Alikhil,Afghanistan,10,0.7142857142857143,2,0.14285714285714285,Finisher,42
+42,Afghanistan vs South Africa,Afghanistan,Mohammad Nabi,7,Out,2,3,0,0,66.667,Mohammad Nabi,Afghanistan,0,0,2,0.6666666666666666,Finisher,42
+42,Afghanistan vs South Africa,Afghanistan,Rashid Khan,8,Out,14,30,0,0,46.667,Rashid Khan,Afghanistan,0,0,14,0.4666666666666667,Finisher,42
+42,Afghanistan vs South Africa,Afghanistan,Noor Ahmad,9,Out,26,32,4,0,81.250,Noor Ahmad,Afghanistan,16,0.5,10,0.3125,Finisher,42
+42,Afghanistan vs South Africa,Afghanistan,Mujeeb Ur Rahman,10,Out,8,5,0,1,160.000,Mujeeb Ur Rahman,Afghanistan,6,1.2,2,0.4,Finisher,42
+42,Afghanistan vs South Africa,Afghanistan,Naveen-ul-Haq,11,Out,2,4,0,0,50.000,Naveen-Ul-Haq,Afghanistan,0,0,2,0.5,Finisher,42
+42,Afghanistan vs South Africa,South Africa,Quinton de Kock,1,Out,41,47,2,3,87.234,Quinton De Kock,South Africa,26,0.5531914893617021,15,0.3191489361702128,Opener,42
+42,Afghanistan vs South Africa,South Africa,Temba Bavuma,2,Out,23,28,3,0,82.143,Temba Bavuma,South Africa,12,0.42857142857142855,11,0.39285714285714285,Opener,42
+42,Afghanistan vs South Africa,South Africa,Rassie van der Dussen,3,Not Out,76,95,6,1,80.000,Rassie Van Der Dussen,South Africa,30,0.3157894736842105,46,0.4842105263157895,Middle,42
+42,Afghanistan vs South Africa,South Africa,Aiden Markram,4,Out,25,32,1,1,78.125,Aiden Markram,South Africa,10,0.3125,15,0.46875,Middle,42
+42,Afghanistan vs South Africa,South Africa,Heinrich Klaasen,5,Out,10,13,1,0,76.923,Heinrich Klaasen,South Africa,4,0.3076923076923077,6,0.46153846153846156,Middle,42
+42,Afghanistan vs South Africa,South Africa,David Miller,6,Out,24,33,1,1,72.727,David Miller,South Africa,10,0.30303030303030304,14,0.42424242424242425,Finisher,42
+42,Afghanistan vs South Africa,South Africa,Andile Phehlukwayo,7,Not Out,39,37,1,3,105.405,Andile Phehlukwayo,South Africa,22,0.5945945945945946,17,0.4594594594594595,Finisher,42
+43,Bangladesh vs Australia,Bangladesh,Tanzid Hasan,1,Out,36,34,6,0,105.882,Tanzid Hasan,Bangladesh,24,0.7058823529411765,12,0.35294117647058826,Opener,43
+43,Bangladesh vs Australia,Bangladesh,Litton Das,2,Out,36,45,5,0,80.000,Litton Das,Bangladesh,20,0.4444444444444444,16,0.35555555555555557,Opener,43
+43,Bangladesh vs Australia,Bangladesh,Najmul Hossain Shanto,3,Out,45,57,6,0,78.947,Najmul Hossain Shanto,Bangladesh,24,0.42105263157894735,21,0.3684210526315789,Middle,43
+43,Bangladesh vs Australia,Bangladesh,Towhid Hridoy,4,Out,74,79,5,2,93.671,Towhid Hridoy,Bangladesh,32,0.4050632911392405,42,0.5316455696202531,Middle,43
+43,Bangladesh vs Australia,Bangladesh,Mahmudullah,5,Out,32,28,1,3,114.286,Mahmudullah,Bangladesh,22,0.7857142857142857,10,0.35714285714285715,Middle,43
+43,Bangladesh vs Australia,Bangladesh,Mushfiqur Rahim,6,Out,21,24,0,1,87.500,Mushfiqur Rahim,Bangladesh,6,0.25,15,0.625,Finisher,43
+43,Bangladesh vs Australia,Bangladesh,Mehidy Hasan Miraz,7,Out,29,20,4,0,145.000,Mehidy Hasan Miraz,Bangladesh,16,0.8,13,0.65,Finisher,43
+43,Bangladesh vs Australia,Bangladesh,Nasum Ahmed,8,Out,7,11,0,0,63.636,Nasum Ahmed,Bangladesh,0,0,7,0.6363636363636364,Finisher,43
+43,Bangladesh vs Australia,Bangladesh,Mahedi Hasan,9,Not Out,2,3,0,0,66.667,Mahedi Hasan,Bangladesh,0,0,2,0.6666666666666666,Finisher,43
+43,Bangladesh vs Australia,Bangladesh,Taskin Ahmed,10,Not Out,0,1,0,0,0.000,Taskin Ahmed,Bangladesh,0,0,0,0,Finisher,43
+43,Bangladesh vs Australia,Australia,Travis Head,1,Out,10,11,2,0,90.909,Travis Head,Australia,8,0.7272727272727273,2,0.18181818181818182,Opener,43
+43,Bangladesh vs Australia,Australia,David Warner,2,Out,53,61,6,0,86.885,David Warner,Australia,24,0.39344262295081966,29,0.47540983606557374,Opener,43
+43,Bangladesh vs Australia,Australia,Mitchell Marsh,3,Not Out,177,132,17,9,134.091,Mitchell Marsh,Australia,122,0.9242424242424242,55,0.4166666666666667,Middle,43
+43,Bangladesh vs Australia,Australia,Steve Smith,4,Not Out,63,64,4,1,98.438,Steve Smith,Australia,22,0.34375,41,0.640625,Middle,43
+44,England vs Pakistan,England,Dawid Malan,1,Out,31,39,5,0,79.487,Dawid Malan,England,20,0.5128205128205128,11,0.28205128205128205,Opener,44
+44,England vs Pakistan,England,Jonny Bairstow,2,Out,59,61,7,1,96.721,Jonny Bairstow,England,34,0.5573770491803278,25,0.4098360655737705,Opener,44
+44,England vs Pakistan,England,Joe Root,3,Out,60,72,4,0,83.333,Joe Root,England,16,0.2222222222222222,44,0.6111111111111112,Middle,44
+44,England vs Pakistan,England,Ben Stokes,4,Out,84,76,11,2,110.526,Ben Stokes,England,56,0.7368421052631579,28,0.3684210526315789,Middle,44
+44,England vs Pakistan,England,Jos Buttler,5,Out,27,18,3,1,150.000,Jos Buttler,England,18,1,9,0.5,Middle,44
+44,England vs Pakistan,England,Harry Brook,6,Out,30,17,2,2,176.471,Harry Brook,England,20,1.1764705882352942,10,0.5882352941176471,Finisher,44
+44,England vs Pakistan,England,Moeen Ali,7,Out,8,6,0,1,133.333,Moeen Ali,England,6,1,2,0.3333333333333333,Finisher,44
+44,England vs Pakistan,England,Chris Woakes,8,Not Out,4,4,1,0,100.000,Chris Woakes,England,4,1,0,0,Finisher,44
+44,England vs Pakistan,England,David Willey,9,Out,15,5,2,1,300.000,David Willey,England,14,2.8,1,0.2,Finisher,44
+44,England vs Pakistan,England,Gus Atkinson,10,Out,0,1,0,0,0.000,Gus Atkinson,England,0,0,0,0,Finisher,44
+44,England vs Pakistan,England,Adil Rashid,11,Not Out,0,1,0,0,0.000,Adil Rashid,England,0,0,0,0,Finisher,44
+44,England vs Pakistan,Pakistan,Abdullah Shafique,1,Out,0,2,0,0,0.000,Abdullah Shafique,Pakistan,0,0,0,0,Opener,44
+44,England vs Pakistan,Pakistan,Fakhar Zaman,2,Out,1,9,0,0,11.111,Fakhar Zaman,Pakistan,0,0,1,0.1111111111111111,Opener,44
+44,England vs Pakistan,Pakistan,Babar Azam,3,Out,38,45,6,0,84.444,Babar Azam,Pakistan,24,0.5333333333333333,14,0.3111111111111111,Middle,44
+44,England vs Pakistan,Pakistan,Mohammad Rizwan,4,Out,36,51,2,0,70.588,Mohammad Rizwan,Pakistan,8,0.1568627450980392,28,0.5490196078431373,Middle,44
+44,England vs Pakistan,Pakistan,Saud Shakeel,5,Out,29,37,4,0,78.378,Saud Shakeel,Pakistan,16,0.43243243243243246,13,0.35135135135135137,Middle,44
+44,England vs Pakistan,Pakistan,Agha Salman,6,Out,51,45,6,1,113.333,Agha Salman,Pakistan,30,0.6666666666666666,21,0.4666666666666667,Finisher,44
+44,England vs Pakistan,Pakistan,Iftikhar Ahmed,7,Out,3,5,0,0,60.000,Iftikhar Ahmed,Pakistan,0,0,3,0.6,Finisher,44
+44,England vs Pakistan,Pakistan,Shadab Khan,8,Out,4,7,1,0,57.143,Shadab Khan,Pakistan,4,0.5714285714285714,0,0,Finisher,44
+44,England vs Pakistan,Pakistan,Shaheen Afridi,9,Out,25,23,3,1,108.696,Shaheen Afridi,Pakistan,18,0.782608695652174,7,0.30434782608695654,Finisher,44
+44,England vs Pakistan,Pakistan,Mohammad Wasim Jr,10,Not Out,16,14,2,1,114.286,Mohammad Wasim Jr,Pakistan,14,1,2,0.14285714285714285,Finisher,44
+44,England vs Pakistan,Pakistan,Haris Rauf,11,Out,35,23,3,3,152.174,Haris Rauf,Pakistan,30,1.3043478260869565,5,0.21739130434782608,Finisher,44
+45,India vs Netherlands,India,Rohit Sharma,1,Out,61,54,8,2,112.963,Rohit Sharma,India,44,0.8148148148148148,17,0.3148148148148148,Opener,45
+45,India vs Netherlands,India,Shubman Gill,2,Out,51,32,3,4,159.375,Shubman Gill,India,36,1.125,15,0.46875,Opener,45
+45,India vs Netherlands,India,Virat Kohli,3,Out,51,56,5,1,91.071,Virat Kohli,India,26,0.4642857142857143,25,0.44642857142857145,Middle,45
+45,India vs Netherlands,India,Shreyas Iyer,4,Not Out,128,94,10,5,136.170,Shreyas Iyer,India,70,0.7446808510638298,58,0.6170212765957447,Middle,45
+45,India vs Netherlands,India,KL Rahul,5,Out,102,64,11,4,159.375,Kl Rahul,India,68,1.0625,34,0.53125,Middle,45
+45,India vs Netherlands,India,Suryakumar Yadav,6,Not Out,2,1,0,0,200.000,Suryakumar Yadav,India,0,0,2,2,Finisher,45
+45,India vs Netherlands,Netherlands,Wesley Barresi,1,Out,4,5,0,0,80.000,Wesley Barresi,Netherlands,0,0,4,0.8,Opener,45
+45,India vs Netherlands,Netherlands,Max O'Dowd,2,Out,30,42,3,1,71.429,Max O'dowd,Netherlands,18,0.42857142857142855,12,0.2857142857142857,Opener,45
+45,India vs Netherlands,Netherlands,Colin Ackermann,3,Out,35,32,6,0,109.375,Colin Ackermann,Netherlands,24,0.75,11,0.34375,Middle,45
+45,India vs Netherlands,Netherlands,Sybrand Engelbrecht,4,Out,45,80,4,0,56.250,Sybrand Engelbrecht,Netherlands,16,0.2,29,0.3625,Middle,45
+45,India vs Netherlands,Netherlands,Scott Edwards,5,Out,17,30,1,0,56.667,Scott Edwards,Netherlands,4,0.13333333333333333,13,0.43333333333333335,Middle,45
+45,India vs Netherlands,Netherlands,Bas de Leede,6,Out,12,21,1,0,57.143,Bas De Leede,Netherlands,4,0.19047619047619047,8,0.38095238095238093,Finisher,45
+45,India vs Netherlands,Netherlands,Teja Nidamanuru,7,Out,54,39,1,6,138.462,Teja Nidamanuru,Netherlands,40,1.0256410256410255,14,0.358974358974359,Finisher,45
+45,India vs Netherlands,Netherlands,Logan van Beek,8,Out,16,15,2,0,106.667,Logan Van Beek,Netherlands,8,0.5333333333333333,8,0.5333333333333333,Finisher,45
+45,India vs Netherlands,Netherlands,Roelof van der Merwe,9,Out,16,8,1,2,200.000,Roelof Van Der Merwe,Netherlands,16,2,0,0,Finisher,45
+45,India vs Netherlands,Netherlands,Aryan Dutt,10,Out,5,11,0,0,45.455,Aryan Dutt,Netherlands,0,0,5,0.45454545454545453,Finisher,45
+45,India vs Netherlands,Netherlands,Paul van Meekeren,11,Not Out,3,4,0,0,75.000,Paul Van Meekeren,Netherlands,0,0,3,0.75,Finisher,45
+46,India vs New Zealand,India,Rohit Sharma,1,Out,47,29,4,4,162.069,Rohit Sharma,India,40,1.3793103448275863,7,0.2413793103448276,Opener,46
+46,India vs New Zealand,India,Shubman Gill,2,Not Out,80,66,8,3,121.212,Shubman Gill,India,50,0.7575757575757576,30,0.45454545454545453,Opener,46
+46,India vs New Zealand,India,Virat Kohli,3,Out,117,113,9,2,103.540,Virat Kohli,India,48,0.4247787610619469,69,0.6106194690265486,Middle,46
+46,India vs New Zealand,India,Shreyas Iyer,4,Out,105,70,4,8,150.000,Shreyas Iyer,India,64,0.9142857142857143,41,0.5857142857142857,Middle,46
+46,India vs New Zealand,India,KL Rahul,5,Not Out,39,20,5,2,195.000,Kl Rahul,India,32,1.6,7,0.35,Middle,46
+46,India vs New Zealand,India,Suryakumar Yadav,6,Out,1,2,0,0,50.000,Suryakumar Yadav,India,0,0,1,0.5,Finisher,46
+46,India vs New Zealand,New Zealand,Devon Conway,1,Out,13,15,3,0,86.667,Devon Conway,New Zealand,12,0.8,1,0.06666666666666667,Opener,46
+46,India vs New Zealand,New Zealand,Rachin Ravindra,2,Out,13,22,3,0,59.091,Rachin Ravindra,New Zealand,12,0.5454545454545454,1,0.045454545454545456,Opener,46
+46,India vs New Zealand,New Zealand,Kane Williamson,3,Out,69,73,8,1,94.521,Kane Williamson,New Zealand,38,0.5205479452054794,31,0.4246575342465753,Middle,46
+46,India vs New Zealand,New Zealand,Daryl Mitchell,4,Out,134,119,9,7,112.605,Daryl Mitchell,New Zealand,78,0.6554621848739496,56,0.47058823529411764,Middle,46
+46,India vs New Zealand,New Zealand,Tom Latham,5,Out,0,2,0,0,0.000,Tom Latham,New Zealand,0,0,0,0,Middle,46
+46,India vs New Zealand,New Zealand,Glenn Phillips,6,Out,41,33,4,2,124.242,Glenn Phillips,New Zealand,28,0.8484848484848485,13,0.3939393939393939,Finisher,46
+46,India vs New Zealand,New Zealand,Mark Chapman,7,Out,2,5,0,0,40.000,Mark Chapman,New Zealand,0,0,2,0.4,Finisher,46
+46,India vs New Zealand,New Zealand,Mitchell Santner,8,Out,9,10,0,0,90.000,Mitchell Santner,New Zealand,0,0,9,0.9,Finisher,46
+46,India vs New Zealand,New Zealand,Tim Southee,9,Out,9,10,1,0,90.000,Tim Southee,New Zealand,4,0.4,5,0.5,Finisher,46
+46,India vs New Zealand,New Zealand,Trent Boult,10,Not Out,2,2,0,0,100.000,Trent Boult,New Zealand,0,0,2,1,Finisher,46
+46,India vs New Zealand,New Zealand,Lockie Ferguson,11,Out,6,3,0,1,200.000,Lockie Ferguson,New Zealand,6,2,0,0,Finisher,46
+48,India vs Australia,India,Rohit Sharma,1,Out,47,31,4,3,151.613,Rohit Sharma,India,34,1.096774193548387,13,0.41935483870967744,Opener,48
+48,India vs Australia,India,Shubman Gill,2,Out,4,7,0,0,57.143,Shubman Gill,India,0,0,4,0.5714285714285714,Opener,48
+48,India vs Australia,India,Virat Kohli,3,Out,54,63,4,0,85.714,Virat Kohli,India,16,0.25396825396825395,38,0.6031746031746031,Middle,48
+48,India vs Australia,India,Shreyas Iyer,4,Out,4,3,1,0,133.333,Shreyas Iyer,India,4,1.3333333333333333,0,0,Middle,48
+48,India vs Australia,India,KL Rahul,5,Out,66,107,1,0,61.682,Kl Rahul,India,4,0.037383177570093455,62,0.5794392523364486,Middle,48
+48,India vs Australia,India,Ravindra Jadeja,6,Out,9,22,0,0,40.909,Ravindra Jadeja,India,0,0,9,0.4090909090909091,Finisher,48
+48,India vs Australia,India,Suryakumar Yadav,7,Out,18,28,1,0,64.286,Suryakumar Yadav,India,4,0.14285714285714285,14,0.5,Finisher,48
+48,India vs Australia,India,Mohammed Shami,8,Out,6,10,1,0,60.000,Mohammed Shami,India,4,0.4,2,0.2,Finisher,48
+48,India vs Australia,India,Jasprit Bumrah,9,Out,1,3,0,0,33.333,Jasprit Bumrah,India,0,0,1,0.3333333333333333,Finisher,48
+48,India vs Australia,India,Kuldeep Yadav,10,Out,10,18,0,0,55.556,Kuldeep Yadav,India,0,0,10,0.5555555555555556,Finisher,48
+48,India vs Australia,India,Mohammed Siraj,11,Not Out,9,8,1,0,112.500,Mohammed Siraj,India,4,0.5,5,0.625,Finisher,48
+48,India vs Australia,Australia,David Warner,1,Out,7,3,1,0,233.333,David Warner,Australia,4,1.3333333333333333,3,1,Opener,48
+48,India vs Australia,Australia,Travis Head,2,Out,137,120,15,4,114.167,Travis Head,Australia,84,0.7,53,0.44166666666666665,Opener,48
+48,India vs Australia,Australia,Mitchell Marsh,3,Out,15,15,1,1,100.000,Mitchell Marsh,Australia,10,0.6666666666666666,5,0.3333333333333333,Middle,48
+48,India vs Australia,Australia,Steve Smith,4,Out,4,9,1,0,44.444,Steve Smith,Australia,4,0.4444444444444444,0,0,Middle,48
+48,India vs Australia,Australia,Marnus Labuschagne,5,Not Out,58,110,4,0,52.727,Marnus Labuschagne,Australia,16,0.14545454545454545,42,0.38181818181818183,Middle,48
+48,India vs Australia,Australia,Glenn Maxwell,6,Not Out,2,1,0,0,200.000,Glenn Maxwell,Australia,0,0,2,2,Finisher,48
